@@ -27,6 +27,7 @@ afterword. The author’s text in this edition is licensed under
 
 [Book description and contents](books/beyond-apparent-paths/README.md)
 · [Download the complete English edition (PDF, 477 pages)](https://raw.githubusercontent.com/bookwormseagull1980/Book-and-Articles/main/books/beyond-apparent-paths/Beyond%20Apparent%20Paths%20-%20The%20Practice%20of%20Seeking%20Truth%20from%20Facts.pdf)
+· [Zenodo DOI for all versions: 10.5281/zenodo.25118300](https://doi.org/10.5281/zenodo.25118300)
 
 ## Foundations and research programme
 

@@ -127,6 +127,9 @@ def main():
         "keywords": book_citation["keywords"],
         "language": "en",
         "version": book_citation["version"],
+        "concept_doi": book_citation["doi"],
+        "doi": book_citation["preferred-citation"]["doi"],
+        "date": str(book_citation["date-released"]),
         "full_pdf": "https://raw.githubusercontent.com/bookwormseagull1980/Book-and-Articles/main/" + quote(book_pdf_path, safe="/"),
     }
     for slug in DATA["reading_order"]:
@@ -187,9 +190,16 @@ def main():
                 structured["datePublished"] = article["date"]
         if book_record:
             meta += '<meta name="keywords" content="' + escape(", ".join(book_record["keywords"])) + '">\n'
+            for name, value in [("citation_title", book_record["title"]), ("citation_author", "Jinku Guo"),
+                                ("citation_doi", book_record["doi"]), ("citation_pdf_url", book_record["full_pdf"]),
+                                ("citation_publication_date", book_record["date"])]:
+                meta += f'<meta name="{name}" content="{escape(value)}">\n'
             structured = {
                 "@context": "https://schema.org", "@type": "Book",
                 "name": book_record["title"], "url": canonical,
+                "identifier": "https://doi.org/" + book_record["doi"],
+                "exampleOfWork": {"@type": "Book", "@id": "https://doi.org/" + book_record["concept_doi"]},
+                "datePublished": book_record["date"],
                 "author": {"@type": "Person", "name": "Jinku Guo", "identifier": "https://orcid.org/0009-0000-6600-6171"},
                 "description": book_record["abstract"],
                 "inLanguage": book_record["language"],
@@ -283,7 +293,8 @@ return to facts and processes, and discover the relations through which the
 world becomes intelligible. This perspective gives the collection its
 philosophical and methodological setting.</p>
 <p class="opening-links"><a href="{base}books/beyond-apparent-paths.html">Book description and 32-chapter contents <span aria-hidden="true">→</span></a>
-<a href="{book['full_pdf']}">Complete English edition · PDF · 477 pages</a></p></section>
+<a href="{book['full_pdf']}">Complete English edition · PDF · 477 pages</a>
+<a href="https://doi.org/{book['concept_doi']}">Zenodo · All versions</a></p></section>
 <section id="foundations" class="research-section"><p class="eyebrow">Foundations and research programme</p>
 <h2><a href="{base}papers/the-logical-starting-point-of-mathematical-logic-and-natural-generation.html">The Logical Starting Point of Mathematical Logic and Natural Generation</a></h2>
 <p>How do the objects, assumptions and operations of a theory acquire their

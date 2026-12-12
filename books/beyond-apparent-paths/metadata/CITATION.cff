@@ -1,17 +1,33 @@
 cff-version: 1.2.0
 message: "Please cite the book when referring to its account of change, emergence, knowledge and action."
-title: "Beyond Apparent Paths: The Practice of Seeking Truth from Facts"
-type: book
+title: &book_title "Beyond Apparent Paths: The Practice of Seeking Truth from Facts"
 version: "1.0"
-date-released: 2026-12-12
+date-released: "2026-12-12"
 license: CC-BY-NC-ND-4.0
-authors:
+authors: &book_authors
   - family-names: Guo
     given-names: Jinku
     orcid: "https://orcid.org/0009-0000-6600-6171"
+doi: "10.5281/zenodo.25118300"
+preferred-citation:
+  type: book
+  title: *book_title
+  authors: *book_authors
+  year: 2026
+  languages:
+    - en
+  edition: "Author’s English Edition, version 1.0"
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25118301"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25118300"
+    description: Zenodo concept DOI for all versions
+  - type: doi
+    value: "10.5281/zenodo.25118301"
+    description: Zenodo DOI for the English edition, version 1.0
 url: "https://bookwormseagull1980.github.io/Book-and-Articles/books/beyond-apparent-paths.html"
-languages:
-  - en
 abstract: >-
   Beyond Apparent Paths: The Practice of Seeking Truth from Facts is an
   exploration of how order, life, consciousness, society, and meaning emerge

@@ -8,6 +8,8 @@
 
 Author’s English Edition, version 1.0 · 12 December 2026 · 32 chapters and an afterword
 
+[Zenodo DOI for all versions: 10.5281/zenodo.25118300](https://doi.org/10.5281/zenodo.25118300)
+
 The author licenses this English edition under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
 You may share the unmodified book for noncommercial purposes with attribution.
 See the [rights notice](metadata/RIGHTS.md) for exclusions.
@@ -88,7 +90,10 @@ Afterword
 ## Citation and rights
 
 Guo, Jinku. 2026. *Beyond Apparent Paths: The Practice of Seeking Truth from Facts*.
-Author’s English Edition, version 1.0. [Book page](https://bookwormseagull1980.github.io/Book-and-Articles/books/beyond-apparent-paths.html).
+Author’s English Edition, version 1.0. Zenodo. [10.5281/zenodo.25118301](https://doi.org/10.5281/zenodo.25118301).
+
+Use the version DOI above for quotations and page references. For the book
+across all versions, cite [10.5281/zenodo.25118300](https://doi.org/10.5281/zenodo.25118300).
 
 [Citation metadata](metadata/CITATION.cff) · [Rights](metadata/RIGHTS.md) · [SHA-256 checksums](metadata/SHA256SUMS)
 

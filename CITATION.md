@@ -2,10 +2,11 @@
 
 For the book's account of change, emergence, knowledge and action, cite:
 
-Guo, Jinku. *Beyond Apparent Paths: The Practice of Seeking Truth from Facts*.
-English book manuscript. [Book description and preview](books/beyond-apparent-paths/README.md).
-Its [citation metadata](books/beyond-apparent-paths/metadata/CITATION.cff)
-records the author, title, language and public introduction address.
+Guo, Jinku. 2026. *Beyond Apparent Paths: The Practice of Seeking Truth from Facts*.
+Author’s English Edition, version 1.0. Zenodo. [10.5281/zenodo.25118301](https://doi.org/10.5281/zenodo.25118301).
+
+For the book across all versions, use [10.5281/zenodo.25118300](https://doi.org/10.5281/zenodo.25118300).
+[Full text and contents](books/beyond-apparent-paths/README.md) · [Citation metadata](books/beyond-apparent-paths/metadata/CITATION.cff)
 
 For the philosophical argument and common research programme, cite:
 

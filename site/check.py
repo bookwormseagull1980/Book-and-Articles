@@ -82,6 +82,12 @@ def check():
     book = (SITE / "books/beyond-apparent-paths.html").read_text(encoding="utf-8")
     assert home.index('id="book"') < home.index('id="foundations"') < home.index('id="research"')
     assert '"@type": "Book"' in book
+    citation = (SITE / "citation.html").read_text(encoding="utf-8")
+    for text in (home, book, citation):
+        assert 'href="https://doi.org/10.5281/zenodo.25118300"' in text
+    for text in (book, citation):
+        assert 'href="https://doi.org/10.5281/zenodo.25118301"' in text
+    assert '<meta name="citation_doi" content="10.5281/zenodo.25118301">' in book
     assert "The Finger Pointing to the Moon" in book
     assert "Knowing Where to Stop Brings Stability" in book
     assert "five-page public preview" in book
