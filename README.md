@@ -21,11 +21,12 @@ emergence, evolution and self-organization. Its central concern is how we come
 to understand and act in a changing world, by returning to facts and processes
 and attending to the relations between different levels of organization.
 
-The five-page English preview presents the title page, the note to the reader
-and the complete contents of the 31-chapter book.
+The complete English edition (version 1.0) includes 32 chapters and an
+afterword. The author’s text in this edition is licensed under
+[CC BY-NC-ND 4.0](books/beyond-apparent-paths/metadata/RIGHTS.md).
 
 [Book description and contents](books/beyond-apparent-paths/README.md)
-· [Read the English preview](https://raw.githubusercontent.com/bookwormseagull1980/Book-and-Articles/main/books/beyond-apparent-paths/Beyond%20Apparent%20Paths%20-%20Preview.pdf)
+· [Download the complete English edition (PDF, 477 pages)](https://raw.githubusercontent.com/bookwormseagull1980/Book-and-Articles/main/books/beyond-apparent-paths/Beyond%20Apparent%20Paths%20-%20The%20Practice%20of%20Seeking%20Truth%20from%20Facts.pdf)
 
 ## Foundations and research programme
 

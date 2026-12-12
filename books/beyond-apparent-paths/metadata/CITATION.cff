@@ -2,6 +2,9 @@ cff-version: 1.2.0
 message: "Please cite the book when referring to its account of change, emergence, knowledge and action."
 title: "Beyond Apparent Paths: The Practice of Seeking Truth from Facts"
 type: book
+version: "1.0"
+date-released: 2026-12-12
+license: CC-BY-NC-ND-4.0
 authors:
   - family-names: Guo
     given-names: Jinku

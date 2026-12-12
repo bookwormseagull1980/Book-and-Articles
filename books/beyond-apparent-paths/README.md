@@ -4,11 +4,13 @@
 
 *Change, order, life, consciousness and understanding.*
 
-[Read the English preview](https://raw.githubusercontent.com/bookwormseagull1980/Book-and-Articles/main/books/beyond-apparent-paths/Beyond%20Apparent%20Paths%20-%20Preview.pdf)
-· [View preview on GitHub](Beyond%20Apparent%20Paths%20-%20Preview.pdf)
+**[Download the complete English edition (PDF, 477 pages)](https://raw.githubusercontent.com/bookwormseagull1980/Book-and-Articles/main/books/beyond-apparent-paths/Beyond%20Apparent%20Paths%20-%20The%20Practice%20of%20Seeking%20Truth%20from%20Facts.pdf)**
 
-The five-page public preview contains the title page, the note to the reader
-and the complete contents of the 31-chapter book.
+Author’s English Edition, version 1.0 · 12 December 2026 · 32 chapters and an afterword
+
+The author licenses this English edition under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+You may share the unmodified book for noncommercial purposes with attribution.
+See the [rights notice](metadata/RIGHTS.md) for exclusions.
 
 ## Book description
 
@@ -73,23 +75,25 @@ collection.
 23. The Limits of Cognition
 24. Thought Without End
 25. The Way Order Takes Shape
-26. From Utmost Complexity to Utmost Simplicity
-27. Returning to the Root Is Stillness
-28. The Wise and the Good
-29. Knowledge and Action Are One
-30. Trends Complete Themselves
-31. Knowing Where to Stop Brings Stability
+26. The Starting Point of Logic
+27. From Utmost Complexity to Utmost Simplicity
+28. Returning to the Root Is Stillness
+29. The Wise and the Good
+30. Knowledge and Action Are One
+31. Trends Complete Themselves
+32. Knowing Where to Stop Brings Stability
 
 Afterword
 
-## Citation and preview
+## Citation and rights
 
-Guo, Jinku. *Beyond Apparent Paths: The Practice of Seeking Truth from Facts*.
-English book manuscript. [Book description and preview](https://bookwormseagull1980.github.io/Book-and-Articles/books/beyond-apparent-paths.html).
+Guo, Jinku. 2026. *Beyond Apparent Paths: The Practice of Seeking Truth from Facts*.
+Author’s English Edition, version 1.0. [Book page](https://bookwormseagull1980.github.io/Book-and-Articles/books/beyond-apparent-paths.html).
 
-[Citation metadata](metadata/CITATION.cff) · [Rights](metadata/RIGHTS.md)
+[Citation metadata](metadata/CITATION.cff) · [Rights](metadata/RIGHTS.md) · [SHA-256 checksums](metadata/SHA256SUMS)
 
-The checksum in `metadata/SHA256SUMS` identifies the preview PDF in this repository.
+The [five-page public preview](https://raw.githubusercontent.com/bookwormseagull1980/Book-and-Articles/main/books/beyond-apparent-paths/Beyond%20Apparent%20Paths%20-%20Preview.pdf)
+shows the contents of an earlier 31-chapter manuscript.
 
 ## Research subjects and results
 

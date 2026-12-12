@@ -118,15 +118,16 @@ def main():
     tree = set(subprocess.check_output(["git", "-c", f"safe.directory={ROOT}", "ls-tree", "-r", "--name-only", "HEAD"], cwd=ROOT, text=True).splitlines())
     book_directory = ROOT / "books/beyond-apparent-paths"
     book_citation = yaml.safe_load((book_directory / "metadata/CITATION.cff").read_text(encoding="utf-8"))
-    book_pdf_path = "books/beyond-apparent-paths/Beyond Apparent Paths - Preview.pdf"
+    book_pdf_path = "books/beyond-apparent-paths/Beyond Apparent Paths - The Practice of Seeking Truth from Facts.pdf"
     if not (ROOT / book_pdf_path).is_file() and book_pdf_path not in tree:
-        raise ValueError(f"Missing book preview: {book_pdf_path}")
+        raise ValueError(f"Missing English edition: {book_pdf_path}")
     book = {
         "title": book_citation["title"],
         "abstract": book_citation["abstract"],
         "keywords": book_citation["keywords"],
         "language": "en",
-        "preview_pdf": "https://raw.githubusercontent.com/bookwormseagull1980/Book-and-Articles/main/" + quote(book_pdf_path, safe="/"),
+        "version": book_citation["version"],
+        "full_pdf": "https://raw.githubusercontent.com/bookwormseagull1980/Book-and-Articles/main/" + quote(book_pdf_path, safe="/"),
     }
     for slug in DATA["reading_order"]:
         directory = ROOT / "articles" / slug
@@ -193,12 +194,10 @@ def main():
                 "description": book_record["abstract"],
                 "inLanguage": book_record["language"],
                 "keywords": book_record["keywords"],
-                "subjectOf": {
-                    "@type": "DigitalDocument",
-                    "name": "English preview: title page, note to the reader and contents",
-                    "inLanguage": "en",
-                    "encoding": {"@type": "MediaObject", "contentUrl": book_record["preview_pdf"], "encodingFormat": "application/pdf"},
-                },
+                "bookEdition": book_record["version"],
+                "numberOfPages": 477,
+                "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+                "encoding": {"@type": "MediaObject", "contentUrl": book_record["full_pdf"], "encodingFormat": "application/pdf"},
             }
         if not article and not book_record:
             meta += '<meta name="keywords" content="' + escape("; ".join(DATA["keywords"])) + '">\n'
@@ -283,8 +282,8 @@ become connected questions about how structures form and endure.</p>
 return to facts and processes, and discover the relations through which the
 world becomes intelligible. This perspective gives the collection its
 philosophical and methodological setting.</p>
-<p class="opening-links"><a href="{base}books/beyond-apparent-paths.html">Book description and 31-chapter contents <span aria-hidden="true">→</span></a>
-<a href="{book['preview_pdf']}">English preview PDF · 5 pages</a></p></section>
+<p class="opening-links"><a href="{base}books/beyond-apparent-paths.html">Book description and 32-chapter contents <span aria-hidden="true">→</span></a>
+<a href="{book['full_pdf']}">Complete English edition · PDF · 477 pages</a></p></section>
 <section id="foundations" class="research-section"><p class="eyebrow">Foundations and research programme</p>
 <h2><a href="{base}papers/the-logical-starting-point-of-mathematical-logic-and-natural-generation.html">The Logical Starting Point of Mathematical Logic and Natural Generation</a></h2>
 <p>How do the objects, assumptions and operations of a theory acquire their

@@ -6,8 +6,8 @@ My book, [Beyond Apparent Paths: The Practice of Seeking Truth from Facts](../bo
 explores how order, life, consciousness and society take shape in a changing
 world. Drawing on the sciences and Eastern and Western philosophy, it develops
 the multi-level account of knowledge and action that provides the philosophical
-and methodological perspective of this collection. A five-page English preview
-presents the title page, the note to the reader and the complete chapter list.
+and methodological perspective of this collection. The complete English
+edition is available for [download as a PDF](https://raw.githubusercontent.com/bookwormseagull1980/Book-and-Articles/main/books/beyond-apparent-paths/Beyond%20Apparent%20Paths%20-%20The%20Practice%20of%20Seeking%20Truth%20from%20Facts.pdf).
 
 My research programme develops mathematics, physics and computation from
 minimal unbiased compositional change. The papers follow a common generating

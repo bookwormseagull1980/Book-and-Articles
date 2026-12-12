@@ -86,9 +86,11 @@ def check():
     assert "Knowing Where to Stop Brings Stability" in book
     assert "five-page public preview" in book
     assert "Beyond%20Apparent%20Paths%20-%20Preview.pdf" in book
-    for path in SITE.rglob("*.html"):
-        text = path.read_text(encoding="utf-8")
-        assert "Beyond%20Apparent%20Paths%20-%20The%20Practice" not in text, path
+    assert "The Starting Point of Logic" in book
+    assert "32-chapter contents" in home
+    assert "https://creativecommons.org/licenses/by-nc-nd/4.0/" in book
+    for text in (home, book):
+        assert 'href="https://raw.githubusercontent.com/bookwormseagull1980/Book-and-Articles/main/books/beyond-apparent-paths/Beyond%20Apparent%20Paths%20-%20The%20Practice%20of%20Seeking%20Truth%20from%20Facts.pdf"' in text
     overviews = json.loads((ROOT / "site/web-overviews.json").read_text(encoding="utf-8"))["papers"]
     assert set(overviews) == set(research["reading_order"])
     for article in catalogue:
