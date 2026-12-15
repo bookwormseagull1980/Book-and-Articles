@@ -9,9 +9,8 @@ identifiers:
 github:
   repository: "https://github.com/bookwormseagull1980/Book-and-Articles"
   path: "articles/a-spectral-criterion-for-emergent-gravity"
-  snapshot_tag: "a-spectral-criterion-for-emergent-gravity-2026-10-23"
-  snapshot_date: "2026-10-23"
-  updated: "2026-10-26"
+  branch: "main"
+  updated: "2026-12-15"
 pdf:
   filename: "A Spectral Criterion for Emergent Gravity.pdf"
-  pages: 71
+  pages: 68

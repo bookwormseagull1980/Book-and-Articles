@@ -10,7 +10,7 @@ SSRN: [Abstract and download page](https://ssrn.com/abstract=7352038)
 
 Zenodo: [10.5281/zenodo.22093524](https://doi.org/10.5281/zenodo.22093524)
 
-Repository snapshot: [23 October 2026](https://github.com/bookwormseagull1980/Book-and-Articles/tree/coarse-graining-and-long-range-response-in-generated-systems-2026-10-23/articles/coarse-graining-and-long-range-response)
+Repository PDF: 15 December 2026 · Earlier snapshot: [23 October 2026](https://github.com/bookwormseagull1980/Book-and-Articles/tree/coarse-graining-and-long-range-response-in-generated-systems-2026-10-23/articles/coarse-graining-and-long-range-response)
 
 ## What must survive when a description is simplified?
 
@@ -34,7 +34,7 @@ The first results establish when an evolution and its observations descend to a 
 
 The response contains four components. The linearized state update determines propagation. A source map specifies how an intervention enters. An observation map specifies what is measured. A direct term records the immediate source response. Exact joint descent preserves this complete response throughout the domain where the associated inverse exists.
 
-For approximate coarse-graining, the paper derives a four-defect identity. It separates the discrepancies in the update, source, observation and direct term while retaining their interaction with the resolvent. The estimates account for displacement of the reference solution and the sensitivity of nonnormal operators. They therefore apply to reductions for which a small entrywise change in the dynamical matrix would otherwise give little information about the measured response.
+For approximate coarse-graining, a four-defect identity separates errors in the update, source coupling, observation and direct term while retaining their interaction with the resolvent. For matched reference branches, the paper compares residues at the two critical roots. If the coarse reference state itself shifts, an independent displacement bound controls the extra error.
 
 Contour and Riesz-projection arguments carry these estimates to visible critical poles and residues. In reciprocal Hilbert-space realizations, a positive crossing on a finite-dimensional critical subspace produces a positive finite-rank residue. The source overlap determines which critical directions remain visible. This provides a direct bridge between mathematically controlled reduction and physically observable long-range behavior.
 
@@ -64,7 +64,7 @@ The practical consequence is a sharper standard for effective models. A model ca
 
 ### Paper keywords
 
-Coarse-graining; Model reduction; Linear response theory; Pole stability; Spectral residues; Memory kernels.
+Coarse-graining; Linear response; Model reduction; Memory kernels; Spectral perturbation theory; Critical phenomena.
 
 ### Primary subjects
 
@@ -88,9 +88,9 @@ Response-preserving coarse-graining; Exact error identity for reduced response; 
 
 ## Public file
 
-- [Read or download the PDF](Coarse-Graining%20and%20Long-Range%20Response%20in%20Generated%20Systems.pdf) — 80 pages.
+- [Read or download the PDF](Coarse-Graining%20and%20Long-Range%20Response%20in%20Generated%20Systems.pdf) — 75 pages.
 - [Citation metadata](metadata/CITATION.cff)
-- [Persistent identifiers and snapshot information](metadata/IDENTIFIERS.yml)
+- [Persistent identifiers and repository information](metadata/IDENTIFIERS.yml)
 - [SHA-256 file checksums](metadata/SHA256SUMS)
 - [Rights](metadata/RIGHTS.md)
 
@@ -107,7 +107,7 @@ Jinku Guo. *Coarse-Graining and Long-Range Response in Generated Systems*. 2026.
 - Zenodo DOI for an archived version: [10.5281/zenodo.22704837](https://doi.org/10.5281/zenodo.22704837)
 - SSRN record: [10.2139/ssrn.7352038](https://doi.org/10.2139/ssrn.7352038)
 
-The repository PDF is identified by its snapshot tag and checksum. The public
+The checksum identifies the current repository PDF. The public
 article records identify the work or their respective deposited versions.
 
 ## Research context

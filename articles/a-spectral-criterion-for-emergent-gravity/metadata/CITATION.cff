@@ -8,8 +8,8 @@ authors:
   orcid: https://orcid.org/0009-0000-6600-6171
 doi: 10.48550/arXiv.2607.21621
 url: https://arxiv.org/abs/2607.21621
-version: '2026-10-23'
-date-released: '2026-10-26'
+version: '2026-12-15'
+date-released: '2026-12-15'
 identifiers:
 - type: doi
   value: 10.48550/arXiv.2607.21621
@@ -23,21 +23,28 @@ identifiers:
 - type: doi
   value: 10.5281/zenodo.22704806
   description: Zenodo DOI for an archived version
-abstract: We give a source-resolved spectral criterion for long-range tensor exchange between
-  conserved matter sources. Exact channel elimination preserves the propagation kernel together
-  with the source and readout maps and the direct response. Common-space estimates control the
-  residue at the displaced critical root of a finite approximation. A positive Källén–Lehmann
-  representation identifies this residue with a zero-invariant-mass atom even at a continuum
-  endpoint. For a complete positive Lorentz-covariant conserved stress tensor we classify the
-  null-shell measure and prove that its TT atomic weight vanishes. A reduced compact spectral
-  realisation instead carries internal tensor vertices into an external two-helicity response.
-  Conservation reduces the leading vertex of localised stationary matter to its total energy.
-  The mixed residue then factorises into the two energies and a common propagation coefficient.
-  Spatial resolvent estimates determine the potential and force with finite-size corrections.
-  Normalisation through the matter vertex leaves one dimensional calibration for the overall
-  Planck scale. The spectral residue fixes the dimensionless exchange strength. The resulting
-  response admits an Einstein–matter effective description under the stated positivity and helicity
-  assumptions together with universal soft coupling and local nonlinear consistency.
+abstract: >-
+  We study long-range tensor exchange between conserved matter sources.
+  For a conserved stress tensor with a positive, Lorentz-covariant
+  Wightman measure in an invariant vacuum, we prove that the measure
+  on the nonzero massless orbit is purely longitudinal. Its transverse
+  traceless (TT) projection has no zero-mass atom. The result requires
+  no assumption about asymptotic particle states.
+  A collective mode can instead mediate exchange through a reduced
+  two-helicity response. At an isolated critical point with positive
+  crossing form, the residue in a reciprocal response is determined by
+  the inverse crossing form and the projected source. We track this
+  residue under exact channel elimination and bound its error at the
+  displaced root of a finite approximation. Spectral matching identifies
+  the residue with the atomic weight of the same observable.
+  A compact model supplies an internal zero and matter vertices;
+  propagation requires matching the momentum dependence.
+  For localised stationary bodies coupled to a common critical direction,
+  the leading exchange is proportional to the product of their total
+  energies, including binding energy. We bound finite-size corrections
+  to the potential and force. Under universal soft coupling and the
+  stated nonlinear consistency conditions, the collective response
+  admits an Einstein-matter description.
 keywords:
 - "Emergent gravity"
 - "Massless spin-2 fields"

@@ -10,7 +10,7 @@ SSRN: [Abstract and download page](https://ssrn.com/abstract=7352000)
 
 Zenodo: [10.5281/zenodo.22093341](https://doi.org/10.5281/zenodo.22093341)
 
-Repository snapshot: [23 October 2026](https://github.com/bookwormseagull1980/Book-and-Articles/tree/a-spectral-criterion-for-emergent-gravity-2026-10-23/articles/a-spectral-criterion-for-emergent-gravity)
+Repository PDF: 15 December 2026 · Earlier snapshot: [23 October 2026](https://github.com/bookwormseagull1980/Book-and-Articles/tree/a-spectral-criterion-for-emergent-gravity-2026-10-23/articles/a-spectral-criterion-for-emergent-gravity)
 
 ## Which spectral response can carry gravity?
 
@@ -41,7 +41,7 @@ This dependence matters when an approximation moves the critical point. The pape
 
 Positive spectral representations provide the next step. A pole at zero invariant mass corresponds to an atom of the Kallen-Lehmann measure, including the case where a continuum begins at the same endpoint. The paper also establishes a structural obstruction for a complete positive Lorentz-covariant measure of a conserved microscopic stress tensor. Under those hypotheses its null-shell contribution is longitudinal and has no transverse-traceless atomic weight. This identifies exactly which realization must be examined when constructing a physical two-helicity exchange channel.
 
-An explicit compact realization supplies such a reduced channel. Its internal tensor response has a simple zero. Scalar and one-form matter sectors provide concrete source vertices, and the inverse response and its slope determine the matching to external propagation. The construction consequently connects the internal spectrum, the observable residue and the external helicity-two covariance.
+The compact model supplies a simple internal zero and matter vertices for scalar and one-form modes. A pole in the external response requires matching this mode to the momentum-dependent inverse response. Its slope and the source overlaps fix the residue.
 
 ### Universal matter coupling and the force law
 
@@ -55,8 +55,8 @@ The effective metric description follows through the usual helicity-two consiste
 
 The main achievement is a usable criterion for emergent gravitational exchange, accompanied by a compact realization and quantitative reduction estimates. It combines several obligations that are often treated separately:
 
-- A simple internal critical direction is connected to an observable pole with an explicit source-dependent residue.
-- Exact elimination and controlled approximation preserve the full exchange response, including the shift of the critical point.
+- A simple internal critical mode gives an observable pole when propagation and source matching hold.
+- Exact elimination preserves the exchange response. For approximations the paper bounds the residue error at the displaced critical root.
 - Positive spectral measures identify the zero-mass contribution and expose an obstruction for the complete microscopic stress-tensor realization.
 - Complete matter vertices produce a leading coupling to total energy and quantitative long-range potential and force estimates.
 
@@ -66,7 +66,7 @@ The generating perspective is concrete here. Collective geometry is obtained by 
 
 ### Paper keywords
 
-Emergent gravity; Massless spin-2 fields; Universal gravitational coupling; Newtonian limit; Spectral positivity; Källén–Lehmann representation.
+Emergent gravity; Stress tensor; Spectral measures; Massless spin-2 fields; Linear response; Newtonian limit.
 
 ### Primary subjects
 
@@ -94,9 +94,9 @@ Kallen-Lehmann representation; Kallen Lehmann spectral representation.
 
 ## Public file
 
-- [Read or download the PDF](A%20Spectral%20Criterion%20for%20Emergent%20Gravity.pdf) — 71 pages.
+- [Read or download the PDF](A%20Spectral%20Criterion%20for%20Emergent%20Gravity.pdf) — 68 pages.
 - [Citation metadata](metadata/CITATION.cff)
-- [Persistent identifiers and snapshot information](metadata/IDENTIFIERS.yml)
+- [Persistent identifiers and repository information](metadata/IDENTIFIERS.yml)
 - [SHA-256 file checksums](metadata/SHA256SUMS)
 - [Rights](metadata/RIGHTS.md)
 
@@ -113,7 +113,7 @@ Jinku Guo. *A Spectral Criterion for Emergent Gravity*. 2026.
 - Zenodo DOI for an archived version: [10.5281/zenodo.22704806](https://doi.org/10.5281/zenodo.22704806)
 - SSRN record: [10.2139/ssrn.7352000](https://doi.org/10.2139/ssrn.7352000)
 
-The repository PDF is identified by its snapshot tag and checksum. The public
+The checksum identifies the current repository PDF. The public
 article records identify the work or their respective deposited versions.
 
 ## Research context

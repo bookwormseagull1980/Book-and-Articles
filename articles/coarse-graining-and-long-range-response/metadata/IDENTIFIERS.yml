@@ -9,9 +9,8 @@ identifiers:
 github:
   repository: "https://github.com/bookwormseagull1980/Book-and-Articles"
   path: "articles/coarse-graining-and-long-range-response"
-  snapshot_tag: "coarse-graining-and-long-range-response-in-generated-systems-2026-10-23"
-  snapshot_date: "2026-10-23"
-  updated: "2026-10-26"
+  branch: "main"
+  updated: "2026-12-15"
 pdf:
   filename: "Coarse-Graining and Long-Range Response in Generated Systems.pdf"
-  pages: 80
+  pages: 75
