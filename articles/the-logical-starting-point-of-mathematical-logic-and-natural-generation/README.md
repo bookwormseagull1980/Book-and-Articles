@@ -74,8 +74,8 @@ Facts](../../books/beyond-apparent-paths/README.md) develops the broader account
 of change, order, life, consciousness and understanding. The technical papers
 develop the corresponding mathematical constructions and physical models.
 
-- [A Spectral Construction of Natural-Number Arithmetic](../a-spectral-construction-of-natural-number-arithmetic/README.md) develops arithmetic with retained expression histories.
-- [Prime Decomposition and Operator Responses in Spectral Natural-Number Arithmetic](../prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic/README.md) develops Hodge prime localization, occupation traces and signed responses.
+- [Arithmetic from Minimal Change I: The Spectral Formation of Natural Numbers](../a-spectral-construction-of-natural-number-arithmetic/README.md) constructs arithmetic on correlation modes and studies how discarded formation data reappear as memory.
+- [Arithmetic from Minimal Change II: Prime Decomposition and Stability under Composition](../prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic/README.md) compares two tests for primality and asks when distinctions among ordered inputs persist and remain observable.
 - [The Spectrum of a Compact Internal Space I](../the-spectrum-of-a-compact-internal-space-i/README.md) and [II](../the-spectrum-of-a-compact-internal-space-ii/README.md) develop gauge–matter structure and quantitative couplings and mass scales.
 - [A Spectral Criterion for Emergent Gravity](../a-spectral-criterion-for-emergent-gravity/README.md), [Coarse-Graining and Long-Range Response](../coarse-graining-and-long-range-response/README.md) and [Compact Internal Space III](../the-spectrum-of-a-compact-internal-space-iii/README.md) develop long-range response and cosmic dynamics.
 - [Dynamics of Generated Spectra](../dynamics-of-generated-spectra-from-minimal-change/README.md) and [Certified Spectral Computation for Semilinear Evolution](../certified-spectral-computation-for-semilinear-evolution/README.md) develop generated functions, finite records and computational cost.

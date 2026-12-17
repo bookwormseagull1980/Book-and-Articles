@@ -64,8 +64,10 @@ explicit maps, operators and compatibility theorems.
 
 | Question | Result to look for | Read |
 | --- | --- | --- |
-| Can the way a number is formed affect its later response? | Finite expression histories, nonzero history-to-value coupling and exact memory | [Arithmetic and histories](articles/a-spectral-construction-of-natural-number-arithmetic/README.md) |
-| Can prime modes be localized by an operator? | A decomposition Hodge kernel with sharp heat-projection error exp(-tau) | [Prime decomposition](articles/prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic/README.md) |
+| What can the value of an expression tell us about its formation? | Two experiments on six, a test of substitution and an exact memory equation | [Arithmetic I](articles/a-spectral-construction-of-natural-number-arithmetic/README.md) |
+| Why do two tests for primality have different stability? | A unit spectral gap versus a probability that tends to zero on prime squares | [Arithmetic II](articles/prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic/README.md) |
+| Can a distinction persist yet be invisible? | Two orders of 2 + 3, the lossless projection and the choice of observation | [Persistence under composition](articles/prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic/README.md#persistence-under-composition) |
+| Where do local factors enter the Langlands and GRH questions? | The abelian example: Dirichlet characters, Euler factors, Gaussian Mellin integrals and the distinction between symmetry and zero location | [Local factors and cancellation](topics/prime-operators.md#local-factors-and-cancellation) |
 | Can one source generate gauge structure, matter and a positive gap? | The faithful gauge quotient, matter carrier, scalar connector and generated Yang–Mills gap | [Compact Internal Space I](articles/the-spectrum-of-a-compact-internal-space-i/README.md) |
 | Can common spectral data constrain particle and cosmological quantities together? | Three-generation selection, mass relations, 41 comparisons and seven test groups | [Compact Internal Space II](articles/the-spectrum-of-a-compact-internal-space-ii/README.md) |
 | Which long-range response has gravitational coupling? | Positive zero-mass tensor residue, matter-energy vertices and two-helicity exchange | [Gravity criterion](articles/a-spectral-criterion-for-emergent-gravity/README.md) |
@@ -74,30 +76,44 @@ explicit maps, operators and compatibility theorems.
 
 ## Principal results
 
-### Generated arithmetic and retained histories
+### Arithmetic from Minimal Change I: The Spectral Formation of Natural Numbers
 
-The arithmetic construction starts from correlation geometry and an ordered
-spectral family. Native modulation and composition define addition and
-multiplication; winding degree certifies the resulting ordered Peano semiring.
-Finite expression fibres retain input order, brackets and operation labels.
-Different ways of producing the same value therefore remain distinguishable.
-The history-assembly operator couples these differences back to observable
-values: a history component with zero initial value readout can produce a
-nonzero later readout. Eliminating the differences gives an exact memory equation.
+In forming seven, we can use either six units added together or the product
+of three and two. The expressions agree in every arithmetic context. But
+the first takes five operations, the second four. If each operation
+contributes a random increment, the difference can be measured.
 
-[Arithmetic and histories](topics/generated-arithmetic.md)
+Part I constructs the modes on which this comparison is made. The rank
+of the joint infinitesimal correlation selects a rotation plane and a
+Gaussian law within the specified class. The correlation scales determine
+a window. Pointwise multiplication and composition of oriented modes
+give an ordered semiring with unique factorization. The paper then
+retains the expressions that evaluate to each number. For every strictly
+positive conditional law on the expressions, two preparations can agree
+in every initial value coefficient and disagree at a given positive
+assembly time. The compressed evolution determines the memory kernel.
 
-### Prime directions and operator responses
+[Paper and reading guide](articles/a-spectral-construction-of-natural-number-arithmetic/README.md) · [Examples and mathematical background](topics/generated-arithmetic.md) · [PDF, 150 pages](articles/a-spectral-construction-of-natural-number-arithmetic/A%20Spectral%20Construction%20of%20Natural-Number%20Arithmetic.pdf)
 
-Cascade-irreducible prime modes, their residue classes in the augmentation
-cotangent space, and degree-one harmonic bar vectors are linked by explicit
-identifications. The degree-one Hodge operator has eigenvalue `d(n)-2`, where
-`d(n)` counts positive divisors; its heat flow localizes the prime sector with
-sharp operator error `exp(-tau)`. Symmetric and graded exterior occupations
-give zeta and reciprocal-zeta traces. Additive input spaces retain the relative
-data required to intertwine addition with multiplicative central parity.
+### Arithmetic from Minimal Change II: Prime Decomposition and Stability under Composition
 
-[Prime decomposition and operator methods](topics/prime-operators.md)
+To test a number greater than one for primality, count its proper ordered
+factorizations or ask how often multiplication occurs as the last step
+of a reduced expression. At a prime square the count is one, while the
+last-step probability is the reciprocal of the square. Only the first
+test separates all composites uniformly from the primes.
+
+Part II follows this distinction into the ordered decompositions of a
+sum. At five, the normalized sum and difference of the orders of 2 + 3
+give identical input probabilities but can lose different amounts of
+squared norm. The common lossless projection identifies what survives
+the prescribed operations. A separate observation determines which of
+those differences remain detectable. Other uses of the same arithmetic
+include Euler products, signed occupation traces, angular momentum
+operators and a conditional rigidity theorem for round three-dimensional
+geometries.
+
+[Paper and reading guide](articles/prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic/README.md) · [Prime operators and related questions](topics/prime-operators.md) · [PDF, 204 pages](articles/prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic/Prime%20Decomposition%20and%20Operator%20Responses%20in%20Spectral%20Natural-Number%20Arithmetic.pdf) · [Interval certificates](articles/prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic/anc/README.md)
 
 ### Gauge structure and the generated Yang-Mills spectral gap
 
@@ -158,8 +174,7 @@ statement to the standard P vs NP problem.
   It develops the account of change, levels and understanding that gives the
   collection its philosophical and methodological setting.
 - **For the common starting point:** read [The Logical Starting Point of Mathematical Logic and Natural Generation](articles/the-logical-starting-point-of-mathematical-logic-and-natural-generation/README.md), which connects the philosophical argument to the research programme.
-- **For the construction:** read *A Spectral Construction of Natural-Number
-  Arithmetic*, then *Prime Decomposition and Operator Responses*. Continue to
+- **For the construction:** begin with [Arithmetic from Minimal Change I](articles/a-spectral-construction-of-natural-number-arithmetic/README.md) on formation, then [Part II](articles/prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic/README.md) on persistence. Continue to
   the generated-spectrum and certified-computation papers for finite observation.
 - **For physics:** start with *Compact Internal Space I*, then its numerical
   companion *II*. Read the gravity criterion and coarse-graining paper before
@@ -167,6 +182,15 @@ statement to the standard P vs NP problem.
 - **For verification:** start with the [Lean library](https://github.com/bookwormseagull1980/Lean-Formalization-of-Arithmetic-and-Basic-Physical-Interfaces)
   and its theorem-to-paper index, or the [V5 reviewer guide](https://github.com/bookwormseagull1980/coarse-graining-genesis/blob/master/REVIEWER_START_HERE.md)
   for computational records, interval enclosures and comparisons.
+
+## Related questions
+
+| Search | Connection to the collection |
+| --- | --- |
+| [Langlands](https://bookwormseagull1980.github.io/Book-and-Articles/?q=Langlands#papers) | Part II, §6: the abelian local factors and the real Gaussian factor of a Dirichlet L-function. |
+| [GRH](https://bookwormseagull1980.github.io/Book-and-Articles/?q=GRH#papers) | Part II, §11: cancellation at the balanced scale in the generalized Riemann hypothesis, an open question. |
+| [YM](https://bookwormseagull1980.github.io/Book-and-Articles/?q=YM#papers) | The Yang–Mills operator and the gap in the specified generated gauge model. |
+| [PNP](https://bookwormseagull1980.github.io/Book-and-Articles/?q=PNP#papers) | P versus NP: the difference between producing a finite record and checking it, illustrated on a specified family of evolution equations. |
 
 ## Papers
 
@@ -176,8 +200,8 @@ Preprint links appear first, followed by the Zenodo archival record.
 | Work | Paper links |
 | --- | --- |
 | [The Logical Starting Point of Mathematical Logic and Natural Generation](articles/the-logical-starting-point-of-mathematical-logic-and-natural-generation/README.md) | [PDF](articles/the-logical-starting-point-of-mathematical-logic-and-natural-generation/The%20Logical%20Starting%20Point%20of%20Mathematical%20Logic%20and%20Natural%20Generation.pdf) · [Citation](articles/the-logical-starting-point-of-mathematical-logic-and-natural-generation/metadata/CITATION.cff) · [Zenodo](https://doi.org/10.5281/zenodo.24071580) |
-| [A Spectral Construction of Natural-Number Arithmetic](articles/a-spectral-construction-of-natural-number-arithmetic/README.md) | [SSRN](https://ssrn.com/abstract=7421398) · [Zenodo](https://doi.org/10.5281/zenodo.22512592) |
-| [Prime Decomposition and Operator Responses in Spectral Natural-Number Arithmetic](articles/prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic/README.md) | [SSRN](https://ssrn.com/abstract=7650278) · [Zenodo](https://doi.org/10.5281/zenodo.23538151) |
+| [Arithmetic from Minimal Change I: The Spectral Formation of Natural Numbers](articles/a-spectral-construction-of-natural-number-arithmetic/README.md) | [SSRN](https://ssrn.com/abstract=7421398) · [Zenodo](https://doi.org/10.5281/zenodo.22512592) |
+| [Arithmetic from Minimal Change II: Prime Decomposition and Stability under Composition](articles/prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic/README.md) | [SSRN](https://ssrn.com/abstract=7650278) · [Zenodo](https://doi.org/10.5281/zenodo.23538151) |
 | [Dynamics of Generated Spectra from Minimal Change: Certified Function Classes and Finite Windows](articles/dynamics-of-generated-spectra-from-minimal-change/README.md) | [SSRN](https://ssrn.com/abstract=7649818) · [Zenodo](https://doi.org/10.5281/zenodo.23536976) |
 | [Certified Spectral Computation for Semilinear Evolution: Finite Records and Polynomial Bit Cost](articles/certified-spectral-computation-for-semilinear-evolution/README.md) | [SSRN](https://ssrn.com/abstract=7659059) · [Zenodo](https://doi.org/10.5281/zenodo.23582642) |
 | [A Spectral Criterion for Emergent Gravity](articles/a-spectral-criterion-for-emergent-gravity/README.md) | [arXiv](https://arxiv.org/abs/2607.21621) · [SSRN](https://ssrn.com/abstract=7352000) · [Zenodo](https://doi.org/10.5281/zenodo.22093341) |

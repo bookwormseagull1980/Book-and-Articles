@@ -152,6 +152,7 @@ def main():
             "github": GITHUB + "/tree/main/articles/" + slug,
             "keywords": citation.get("keywords", []),
             "paper_keywords": DISCOVERY["papers"][slug]["paper_keywords"],
+            "search_aliases": DISCOVERY["papers"][slug].get("search_aliases", []),
             "abstract": citation.get("abstract", ""),
             "web_summary": WEB_OVERVIEWS[slug]["summary"],
             "date": str(citation.get("date-released", "")),
@@ -254,15 +255,24 @@ def main():
     )
     article_rows = []
     for number, article in enumerate(articles, 1):
-        search = escape(" ".join([article["title"], article["web_summary"], article["abstract"], *article["keywords"]]))
-        keywords = escape(" · ".join(article["keywords"][:6]))
+        search = escape(" ".join([article["title"], article["web_summary"], article["abstract"],
+                                  *article["keywords"], *article["search_aliases"]]))
+        keywords = escape(" · ".join(article["paper_keywords"] or article["keywords"][:6]))
+        groups = DISCOVERY["papers"][article["slug"]].get("categories", {})
+        subject_index = ""
+        if DISCOVERY["papers"][article["slug"]].get("show_subject_index"):
+            items = "".join(
+                f'<p><strong>{escape(subject)}</strong>: {escape("; ".join(terms))}</p>'
+                for subject, terms in groups.items()
+            )
+            subject_index = f'<details class="paper-abstract"><summary>Subject index · English / 中文</summary>{items}</details>'
         article_rows.append(f'''<article class="paper-row" data-search="{search}">
 <span class="paper-index">{number:02d}</span><div>
 <h3><a href="{base}papers/{article["slug"]}.html">{escape(article["title"])}</a></h3>
 <p>{escape(article["web_summary"])}</p>
 <details class="paper-abstract"><summary>Manuscript abstract</summary>
 <p>{escape(article["abstract"])}</p></details>
-<p class="paper-keywords">{keywords}</p>
+<p class="paper-keywords">{keywords}</p>{subject_index}
 <p class="paper-links">{paper_links(article)}
 <a href="{article["pdf"]}">Read PDF</a>
 <a href="{article["github"]}">Files &amp; supplement</a></p></div></article>''')
@@ -333,9 +343,8 @@ realizations and response classes connecting one stage to the next.
 <p>For the broader ideas, begin with <a href="{base}books/beyond-apparent-paths.html">Beyond Apparent Paths</a>.
 For a mathematical construction, physical mechanism or verification record,
 follow one of the routes below.</p><div class="reading-columns">
-<div><h3>Mathematical construction</h3><p>Begin with natural-number arithmetic,
-then prime decomposition and generated spectra. Expression histories connect
-arithmetic values to later response and memory.</p></div>
+<div><h3>Mathematical construction</h3><p><a href="{base}papers/a-spectral-construction-of-natural-number-arithmetic.html">Arithmetic I</a> asks why two ways of forming six can differ in a later measurement.
+<a href="{base}papers/prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic.html">Arithmetic II</a> asks what can still be distinguished about the two orders of 2 + 3.</p></div>
 <div><h3>Physical response</h3><p>Read Compact Internal Space I and II, then
 the gravity criterion and coarse-graining. The third compact-space paper develops
 finite-window cosmic structure.</p></div>
@@ -344,6 +353,12 @@ and theorem-to-paper mappings. V5 gives executable source records, interval
 certificates and observational comparisons.</p></div></div></section>
 <section id="papers"><div class="section-heading"><h2>Papers</h2>
 <label class="search-label">Find a paper<input id="paper-search" type="search" placeholder="Title, subject or result" aria-controls="paper-list"></label></div>
+<p class="opening-links">Research questions:
+<a href="?q=Langlands#papers">Langlands</a> ·
+<a href="?q=YM#papers">YM</a> ·
+<a href="?q=GRH#papers">GRH</a> ·
+<a href="?q=PNP#papers">PNP</a> ·
+<a href="?q=#papers">All papers</a></p>
 <p id="search-status" class="muted" aria-live="polite">{len(articles)} papers</p>
 <div id="paper-list">{"".join(article_rows)}</div></section>'''
     page("index.html", DATA["title"] + ": " + DATA["subtitle"], landing)

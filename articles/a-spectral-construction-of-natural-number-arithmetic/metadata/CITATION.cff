@@ -1,7 +1,6 @@
 cff-version: 1.2.0
-message: If you use this article, cite its SSRN record or the appropriate deposited version
-  listed below.
-title: A Spectral Construction of Natural-Number Arithmetic
+message: "Cite this article using the SSRN or Zenodo DOI below."
+title: "Arithmetic from Minimal Change I: The Spectral Formation of Natural Numbers"
 type: article
 authors:
 - family-names: Guo
@@ -9,96 +8,274 @@ authors:
   orcid: https://orcid.org/0009-0000-6600-6171
 doi: 10.2139/ssrn.7421398
 url: https://ssrn.com/abstract=7421398
-date-released: '2026-11-14'
+date-released: '2026-12-17'
 identifiers:
 - type: doi
   value: 10.2139/ssrn.7421398
-  description: SSRN record
+  description: SSRN preprint
 - type: doi
   value: 10.5281/zenodo.22512592
-  description: Zenodo concept DOI for all versions
+  description: Zenodo concept DOI
+preferred-citation:
+  type: article
+  title: "Arithmetic from Minimal Change I: The Spectral Formation of Natural Numbers"
+  authors:
+  - family-names: Guo
+    given-names: Jinku
+    orcid: https://orcid.org/0009-0000-6600-6171
+  year: 2026
+  doi: 10.2139/ssrn.7421398
+  url: https://ssrn.com/abstract=7421398
 abstract: >-
-  We construct natural-number arithmetic on correlation modes together with
-  source-weighted dynamics of its generating expressions. Minimal unbiased compositional
-  change determines a rotation plane and a Gaussian law. Local information and total
-  normalized correlation determine a finite window. Within the separated nondegenerate
-  homogeneous local boundary class, preservation of constants selects the Neumann
-  closure. Modulation and composition of the oriented modes give an ordered Peano
-  semiring with unique factorization, quadratic energy and canonical scale transport.
-  Winding degree certifies the arithmetic. Each natural value has a finite expression
-  fibre. Equal root-channel weights and independent child assembly define a positive
-  history law with the original Gaussian marginal. Conditional readout separates value
-  information from history variation. The same weights on parent–child relations define
-  a nonnegative self-adjoint trace-class assembly operator with explicit Gaussian cutoff
-  bounds. A history difference at value four has zero initial readout but a strictly
-  nonzero subsequent value response under the complete operator. This coupling persists
-  under small changes of the relevant conditional weights. Eliminating history
-  differences gives an exact memory equation and a joint norm budget. Signed balances,
-  fractions and certified limits extend the scalar field. The natural-mode arithmetic,
-  finite-fibre history law and assembly results have accompanying Lean formalizations.
+  We construct the natural numbers as modes of a correlation operator and study
+  what arithmetic evaluation forgets about their formation. For faithful
+  irreducible orthogonal actions of nontrivial compact connected Lie groups, we
+  compare the responses of different inputs to a common random increment. Among
+  nontrivial weakly continuous symmetric convolution semigroups on the
+  corresponding Lie algebras, the least real rank of the joint infinitesimal
+  correlation is two. Equality selects a rotation plane and a Gaussian law up to
+  scale. The local and integral scales of the correlation determine an interval
+  whose oriented Neumann modes admit two operations, pointwise multiplication and
+  composition. Winding degree identifies the resulting ordered semiring with the
+  nonnegative integers. A number may have many expressions. With unit constructor
+  coefficients and product inputs, consistency between the formation of an
+  expression and its subsequent use determines a unique conditional law. The
+  possible last steps are equiprobable, although the completed trees need not be.
+  We use the Gaussian masses and the conditional weights to define a nonnegative
+  trace-class operator on expression amplitudes. For any strictly positive
+  conditional law, there exist preparations with identical initial value
+  coefficients and distinct value coefficients at a prescribed positive time. The
+  compressed evolution determines the memory kernel. Its integral gives the
+  supremum of the reductions in quadratic cost attainable at a prescribed value
+  observation.
 keywords:
-- "Construction of natural numbers"
-- "Spectral arithmetic"
-- "Gaussian convolution semigroups"
+- "Natural numbers"
+- "Convolution semigroups"
+- "Neumann spectrum"
 - "Arithmetic expression trees"
-- "History-dependent dynamics"
-- "Memory kernels"
-- "Conditional expectation"
 - "Trace-class operators"
-- "Non-Markovian dynamics"
-- "Gaussian semigroups"
-- "Formalized mathematics"
-- "Natural-number objects"
+- "Memory kernels"
+- "natural-number objects"
 - "Peano arithmetic"
-- "Unique factorization"
-- "Arithmetic expressions"
-- "Spectral theory"
-- "Foundations of arithmetic"
-- "Ordered semirings"
-- "Recursive constructions"
-- "Expression enumeration"
-- "Evaluation maps"
-- "Finite fibres"
-- "Generation histories"
-- "Winding number"
-- "Circle endomorphisms"
-- "Gaussian distributions"
+- "ordered semirings"
+- "structural recursion"
+- "successor"
+- "arithmetic identity"
+- "substitution of equals"
+- "congruences"
+- "evaluation quotients"
+- "Euclidean division"
+- "unique prime factorization"
+- "reversible changes"
+- "compact connected Lie groups"
+- "faithful irreducible orthogonal representations"
+- "Gaussian increments"
+- "symmetric convolution semigroups"
+- "Lévy–Khintchine representation"
+- "autocorrelation"
+- "minimal rank"
+- "joint infinitesimal correlation"
+- "correlation operators"
+- "local and integral scales"
 - "Neumann boundary conditions"
-- "Conditional variance"
-- "Conditional entropy"
-- "Scale covariance"
-- "Universal algebra"
-- "Structural recursion"
-- "Spectral decomposition"
-- "Heat semigroups"
-- "Probability measures"
-- "Hilbert spaces"
-- "Orthogonal projections"
-- "Self-adjoint operators"
-- "Trace-class estimates"
-- "Contraction semigroups"
-- "Integral equations"
-- "Projection methods"
+- "heat semigroups"
+- "circle endomorphisms"
+- "winding degree"
+- "modulation"
+- "composition"
+- "scale transport"
+- "orientation"
+- "spectral approximation"
+- "arithmetic formula trees"
+- "ordered binary trees"
+- "expression enumeration"
+- "conditional formation probabilities"
+- "phase fibres"
+- "coherent amplitudes"
+- "conditional expectation"
+- "entropy"
+- "covariance"
+- "Gaussian mixtures"
+- "formation length"
+- "fourth cumulants"
+- "detailed balance"
+- "parent–child incidence forms"
+- "trace-class estimates"
 - "Gaussian tail bounds"
+- "Hilbert space compression"
+- "adjoints"
+- "observability"
+- "contraction semigroups"
+- "dissipation"
+- "Schur complements"
+- "quadratic minimization"
+- "signed balances"
+- "rational ratios"
+- "nested intervals"
+- "certified real refinements"
+- "residue characters"
+- "finite precision"
+- "Hilbert norm convergence"
+- "formalized mathematics"
 - "Lean theorem proving"
-- "Machine-checked proofs"
-- "Spectral construction of natural-number arithmetic"
-- "Finite evaluation fibres of arithmetic expressions"
-- "Unique factorization on generated arithmetic modes"
-- "Exact separation of value and expression-history information"
-- "Nontrivial coupling between arithmetic values and expression histories"
-- "Trace-class operator from arithmetic expression assembly"
-- "Exact memory equation for arithmetic readout"
-- "Canonical scale and orientation transport of arithmetic"
-- "自然数构造"
-- "自然数对象"
-- "皮亚诺算术"
+- "Minimal change"
+- "Natural generation"
+- "Gaussian selection"
+- "Joint response rank"
+- "Symmetric Lévy processes"
+- "Independent increments"
+- "Correlation length"
+- "Gaussian heat kernel"
+- "Infinitesimal Gram kernel"
+- "Comparison by inversion"
+- "Autocorrelation of increments"
+- "Scale covariance"
+- "Rotation group SO(2)"
+- "Unitary transport"
+- "Common random input"
+- "Spectral formation of natural numbers"
+- "Ordered Peano semiring"
+- "Composition irreducibility"
+- "Winding number"
+- "Successor map"
+- "Endomorphisms of the circle"
+- "Power maps"
+- "Spectral projections"
+- "Constant mode"
+- "Spectral energy"
+- "Additive modulation"
+- "Multiplicative cascade"
+- "Euclidean algorithm"
+- "Bézout identity"
+- "Prime valuations"
+- "Ring of integers"
+- "Rational completion"
+- "Cauchy sequences"
+- "Evaluation congruence"
+- "Tree enumeration"
+- "Fibre cardinality"
+- "Uniform last-step probabilities"
+- "Assembly law"
+- "Generation histories"
+- "Formation length distribution"
+- "Characteristic functions"
+- "Conditional entropy"
+- "Conditional variance"
+- "Conditional covariance"
+- "Law of total variance"
+- "Coincidence probability"
+- "Excess kurtosis"
+- "Source-weighted amplitudes"
+- "Evaluation fibres"
+- "Quantum canonical correlation"
+- "Kubo–Mori inner product"
+- "Self-adjoint operators"
+- "Trace norm"
+- "Compression defect"
+- "Orthogonal complement"
+- "History-dependent dynamics"
+- "Non-Markovian dynamics"
+- "Volterra equations"
+- "Mori–Zwanzig projection"
+- "Observable subspaces"
+- "Nonautonomous value dynamics"
+- "Inverse problems"
+- "Dissipation identity"
+- "Hidden state reconstruction"
+- "Minimum quadratic cost"
+- "Memory first moment"
+- "Range criterion"
+- "Spectral calculus"
+- "Semigroup compression"
+- "Linear response"
+- "Phase covariance"
+- "Operator kernels"
+- "How can arithmetic arise from change?"
+- "When can equal values be substituted?"
+- "Orthogonal modes with correlated increments"
+- "A Gaussian mixture at six"
+- "Four last steps and six trees"
+- "Unique factorization of natural modes"
+- "Recovering memory from compressed observations"
+- "Nonautonomy at every positive assembly time"
+- "Gaussian control of infinite expression families"
+- "When is the least assembly cost attained?"
+- "最小变化"
+- "自然数的谱构造"
+- "算术身份"
+- "可逆变化"
+- "内生相关"
+- "共同增量"
+- "高斯卷积半群"
+- "相关尺度"
+- "诺伊曼谱"
+- "圆周映射"
+- "绕数"
+- "调制与级联"
+- "有序半环"
+- "后继与递归"
+- "素数不可约性"
 - "唯一分解"
 - "算术表达式树"
 - "生成历史"
-- "条件期望"
+- "相位纤维"
+- "相干形成"
+- "条件概率"
 - "条件熵"
+- "共同变化响应"
+- "详细平衡"
 - "迹类算子"
-- "非马尔可夫动力学"
+- "观测与耗散"
+- "记忆核"
+- "舒尔补"
+- "算术扩张"
+- "谱逼近"
+- "Lean 形式化"
+- "皮亚诺算术"
+- "高斯选择"
+- "最小联合秩"
+- "自然数构造"
+- "算术生成"
+- "生成关系"
+- "高斯自相关"
+- "谱算术"
+- "高斯热核"
+- "复合律"
+- "稳定关系"
+- "有限相关窗"
+- "诺伊曼边界条件"
+- "谱模"
+- "连续与离散"
+- "圆周自同态"
+- "乘法级联"
+- "表达式计数"
+- "形成长度"
+- "等值替换"
+- "条件方差"
+- "条件期望"
+- "混合高斯分布"
+- "四阶累积量"
+- "算子压缩"
+- "自伴算子"
+- "观测子空间"
+- "非自治性"
 - "记忆方程"
-- "形式化数学"
+- "记忆效应"
+- "算术动力学"
+- "非马尔可夫动力学"
+- "极小二次代价"
+- "算术基本定理"
+- "最小变化生成自然数"
+- "Arithmetic from Minimal Change Part I"
+- "Arithmetic from Minimal Change 1"
+- "Part 1"
+- "7A"
+- "论文7A"
+- "A Spectral Construction of Natural-Number Arithmetic"
+- "Mori-Zwanzig"
+- "Levy-Khintchine"
+- "Gaussian autocorrelation"
+- "spectral arithmetic"
+- "expression fibers"
+- "Neumann eigenfunctions"
+- "Lean 4"

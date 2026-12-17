@@ -17,14 +17,21 @@ const search = document.getElementById("paper-search");
 if (search) {
   const rows = [...document.querySelectorAll(".paper-row")];
   const status = document.getElementById("search-status");
-  search.addEventListener("input", () => {
-    const terms = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  const normalize = value => value.normalize("NFKC").toLowerCase().replace(/[–‑−]/g, "-");
+  const acronyms = new Set(["ym", "grh", "rh", "pnp"]);
+  const filterPapers = () => {
+    const terms = normalize(search.value).trim().split(/\s+/).filter(Boolean);
     let count = 0;
     for (const row of rows) {
-      const haystack = row.dataset.search.toLowerCase();
-      row.hidden = !terms.every(term => haystack.includes(term));
+      const haystack = normalize(row.dataset.search);
+      row.hidden = !terms.every(term => acronyms.has(term)
+        ? new RegExp("\\b" + term + "\\b").test(haystack)
+        : haystack.includes(term));
       if (!row.hidden) count += 1;
     }
     status.textContent = count === 0 ? "No matching papers" : count + (count === 1 ? " paper" : " papers");
-  });
+  };
+  search.addEventListener("input", filterPapers);
+  search.value = new URLSearchParams(location.search).get("q") || "";
+  filterPapers();
 }

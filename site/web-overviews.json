@@ -5,7 +5,7 @@
       "summary": "Why begin with change? This research programme connects the formation of mathematical objects, physical structures and finite computations, and explains which questions are pursued by each branch."
     },
     "prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic": {
-      "summary": "Prime factorization acquires an operator realization: the degree-one decomposition Hodge flow isolates prime modes with error exp(-tau), while linked occupation spaces recover zeta and reciprocal-zeta traces."
+      "summary": "Two tests identify exactly the same primes, but only one has a uniform gap. At fixed sum a phase change can expose one input to loss while leaving another undamped. The paper identifies the surviving subspace and derives the spin action on ordered sums."
     },
     "a-spectral-criterion-for-emergent-gravity": {
       "summary": "A source-resolved spectral criterion links long-range two-helicity exchange to a positive zero-mass residue, matter energies and universal coupling, with explicit control of finite-approximation errors."
@@ -29,7 +29,7 @@
       "summary": "Finite records certify an infinite-dimensional nonlinear trajectory without rerunning its producer. For the encoded Neumann family, construction, record length and checking have explicit polynomial bit-cost bounds."
     },
     "a-spectral-construction-of-natural-number-arithmetic": {
-      "summary": "Natural-number arithmetic is constructed together with its generating expressions. Histories with the same value can have different later responses, and eliminating those differences produces an exact memory equation."
+      "summary": "Adding six units and multiplying three by two give the same number. Do they also give the same response? The paper constructs arithmetic on Gaussian correlation modes and shows why discarding the steps of a calculation changes what can be predicted from its value."
     }
   }
 }

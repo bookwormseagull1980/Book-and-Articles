@@ -12,6 +12,11 @@ For the philosophical argument and common research programme, cite:
 
 Guo, Jinku. *The Logical Starting Point of Mathematical Logic and Natural Generation: Philosophical Ideas, Mathematical and Physical Pictures, and a Research Programme*. Preprint, 2026. [10.5281/zenodo.24071580](https://doi.org/10.5281/zenodo.24071580). [Article and citation metadata](articles/the-logical-starting-point-of-mathematical-logic-and-natural-generation/README.md).
 
+For the mathematical construction and its uses under composition, cite the relevant paper:
+
+- Guo, Jinku. 2026. [*Arithmetic from Minimal Change I: The Spectral Formation of Natural Numbers*](articles/a-spectral-construction-of-natural-number-arithmetic/README.md). [SSRN](https://doi.org/10.2139/ssrn.7421398) · [Zenodo](https://doi.org/10.5281/zenodo.22512592) · [Citation file](articles/a-spectral-construction-of-natural-number-arithmetic/metadata/CITATION.cff).
+- Guo, Jinku. 2026. [*Arithmetic from Minimal Change II: Prime Decomposition and Stability under Composition*](articles/prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic/README.md). [SSRN](https://doi.org/10.2139/ssrn.7650278) · [Zenodo](https://doi.org/10.5281/zenodo.23538151) · [Citation file](articles/prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic/metadata/CITATION.cff) · [Computational supplement](articles/prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic/anc/README.md).
+
 Each article is a distinct work. Cite the article whose theorem, model or
 calculation you use; its directory contains `metadata/CITATION.cff` and
 `metadata/IDENTIFIERS.yml`. The [paper catalogue](README.md#papers) lists arXiv,

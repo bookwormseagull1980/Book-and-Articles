@@ -1,105 +1,101 @@
-# A Spectral Construction of Natural-Number Arithmetic
+# Arithmetic from Minimal Change I: The Spectral Formation of Natural Numbers
+
+[**Read or download the paper**](A%20Spectral%20Construction%20of%20Natural-Number%20Arithmetic.pdf) · [Part II: Prime Decomposition and Stability under Composition](../prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic/README.md)
 
 Author: [Jinku Guo](https://orcid.org/0009-0000-6600-6171)
 
-Work type: Research article
+Work type: Research article · Mathematics · 150 pages
 
-SSRN: [Abstract and download page](https://ssrn.com/abstract=7421398)
+SSRN: [Abstract and download page](https://ssrn.com/abstract=7421398) · [10.2139/ssrn.7421398](https://doi.org/10.2139/ssrn.7421398)
 
 Zenodo: [10.5281/zenodo.22512592](https://doi.org/10.5281/zenodo.22512592)
 
 Current repository copy: [main](https://github.com/bookwormseagull1980/Book-and-Articles/tree/main/articles/a-spectral-construction-of-natural-number-arithmetic)
 
-Updated: 14 November 2026.
+Updated: 17 December 2026.
 
 ## Abstract
 
-We construct natural-number arithmetic on correlation modes together with
-source-weighted dynamics of its generating expressions. Minimal unbiased compositional
-change determines a rotation plane and a Gaussian law. Local information and total
-normalized correlation determine a finite window. Within the separated nondegenerate
-homogeneous local boundary class, preservation of constants selects the Neumann closure.
-Modulation and composition of the oriented modes give an ordered Peano semiring with
-unique factorization, quadratic energy and canonical scale transport. Winding degree
-certifies the arithmetic. Each natural value has a finite expression fibre. Equal
-root-channel weights and independent child assembly define a positive history law with
-the original Gaussian marginal. Conditional readout separates value information from
-history variation. The same weights on parent–child relations define a nonnegative
-self-adjoint trace-class assembly operator with explicit Gaussian cutoff bounds. A
-history difference at value four has zero initial readout but a strictly nonzero
-subsequent value response under the complete operator. This coupling persists under
-small changes of the relevant conditional weights. Eliminating history differences gives
-an exact memory equation and a joint norm budget. Signed balances, fractions and
-certified limits extend the scalar field. The natural-mode arithmetic, finite-fibre
-history law and assembly results have accompanying Lean formalizations.
+We construct the natural numbers as modes of a correlation operator and study what arithmetic evaluation forgets about their formation. For faithful irreducible orthogonal actions of nontrivial compact connected Lie groups, we compare the responses of different inputs to a common random increment. Among nontrivial weakly continuous symmetric convolution semigroups on the corresponding Lie algebras, the least real rank of the joint infinitesimal correlation is two. Equality selects a rotation plane and a Gaussian law up to scale. The local and integral scales of the correlation determine an interval whose oriented Neumann modes admit two operations, pointwise multiplication and composition. Winding degree identifies the resulting ordered semiring with the nonnegative integers. A number may have many expressions. With unit constructor coefficients and product inputs, consistency between the formation of an expression and its subsequent use determines a unique conditional law. The possible last steps are equiprobable, although the completed trees need not be. We use the Gaussian masses and the conditional weights to define a nonnegative trace-class operator on expression amplitudes. For any strictly positive conditional law, there exist preparations with identical initial value coefficients and distinct value coefficients at a prescribed positive time. The compressed evolution determines the memory kernel. Its integral gives the supremum of the reductions in quadratic cost attainable at a prescribed value observation.
 
 ## Research overview
 
-### Arithmetic with its construction history retained
+### When is a number enough?
 
-This paper constructs natural-number arithmetic from a correlation spectrum and then resolves its values into the expressions by which they are generated. Its central achievement is to connect three levels that are usually studied separately: arithmetic values, the histories of arithmetic operations, and an evolution acting on those histories. The resulting system retains both the familiar numerical laws and information that numerical evaluation alone removes.
+To add one to six, we need never ask how the six was obtained. We may have added six units or multiplied a sum of three units by a sum of two. Either expression can replace the other in every subsequent sum and product. Suppose instead that each operation contributes a random displacement. The first calculation takes five operations, the second four. Does a measurement of the value still tell us enough to predict a later measurement of the same kind?
 
-The source is minimal unbiased compositional change. The least-dimensional faithful irreducible real orthogonal carrier is a rotation plane. Independent composition, exact same-shape self-similarity and unit covariance determine square-root scaling and a Gaussian law. Local information and normalized total correlation give the characteristic local and global lengths. Preservation of constants selects Neumann closure within the stated separated nondegenerate homogeneous local boundary class.
+Figure 1 (p. 2) follows these two expressions from their unit leaves to a common value and then to two different tests. Arithmetic substitution identifies the trees. An evolution acting on the relations between parents and children can distinguish preparations which initially agree in every value coefficient. Equation (12.18), p. 87, locates the first difference in the observed unit coefficient: it comes from using six to form seven.
 
-Spectral projections are ordered by their Gaussian response before an integer enumeration is introduced. Orientation selects the positive analytic modes. Pointwise modulation and circle-map composition define their addition and multiplication; modulation by the first positive mode defines successor. The paper proves the Peano recursion structure, unique prime factorization and canonical transport under scale and orientation changes. Winding degree certifies the resulting natural-number arithmetic.
+### Two comparisons of change
 
-### Resolving how a value is generated
+If a change can be undone, comparing two changes amounts to composing one with the inverse of the other. On an additive line the corresponding comparison of independent increments is their difference. For symmetric laws it has the same distribution as their sum. Thus the autocorrelation belongs to the same convolution family and can itself enter a further comparison. This equality of laws does not make the independent draws statistically dependent.
 
-The next construction retains ordered, bracketed addition and multiplication expressions. Only the specified zero, unit and absorbing reductions are imposed at this level. Arithmetic evaluation identifies expressions with the same value, while each value has a finite expression fibre. This gives a precise space in which the construction of a number can itself be observed.
+A second experiment applies **one and the same increment** to several inputs. Now the question is how many independent first-order responses the increment can produce. This is measured by the real rank of the infinitesimal Gram kernel of these joint responses. A small change in magnitude need not reduce this rank.
 
-The simplest example is six. Adding six unit leaves and multiplying an additive expression for three by an additive expression for two give the same root value and the same root energy. Their leaf counts are six and five, while their accumulated internal quadratic defects are thirty and thirty-one. In both cases leaf energy plus accumulated defect is thirty-six. The equality at the root coexists with a measurable difference in the construction.
+Theorem 3.7 (p. 11) minimizes the rank jointly over faithful irreducible orthogonal actions of nontrivial compact connected Lie groups and nontrivial weakly continuous symmetric convolution semigroups on their Lie algebras. The rank is at least the dimension of the real representation. At equality with the minimum two, the action is planar. Varying the sensitivity of the comparison then distinguishes a Gaussian fluctuation from the finite chords produced by jumps. The rank condition excludes the jump part. The square-root scaling of the Gaussian law follows from the selection.
 
-A recursive positive law gives equal weight to the admissible root channels and assembles their subhistories independently. This law differs from uniform counting of all complete expressions. Phase invariance determines a finite phase extension. Summing the resolved source over histories and phases recovers the original Gaussian mass of each mode exactly. Expression multiplicity therefore enriches the source without changing its original partition function.
+### Arithmetic on the correlation modes
 
-Weighted amplitude readout, probability pushforward and conditional expectation have distinct definitions. Exact variance and entropy identities separate the information in the root value from the information remaining within its fibre. The example of six has strictly positive conditional leaf-count variance, giving a concrete instance of information preserved by the resolved construction.
+The local and integral scales measure different properties of the correlation profile: its behaviour near agreement and its total extent. They specify the ends of an interval. Within the separated, nondegenerate homogeneous local boundary class, preservation of constants selects the Neumann operator. The response orders the modes. A choice of orientation gives circle maps on which the operations can be performed directly:
 
-### A complete operator on generation histories
+- **Modulation:** multiplying the maps pointwise adds their winding degrees. Modulation by the first positive mode gives the successor.
+- **Cascade:** composing the maps multiplies their degrees. Irreducibility for composition, with the unit excluded, identifies the prime modes.
 
-The same source weights determine a parent-child assembly response. The paper constructs a nonnegative self-adjoint trace-class operator on the complete counting history space. Its trace tail has an explicit Gaussian bound independent of the number of expressions in each fibre. Finite root cutoffs converge in trace norm, and the full operator generates a contraction evolution with a dissipation identity.
+Theorem 6.4 (p. 46) identifies the resulting ordered semiring with the nonnegative integers. The construction uses ordinary analysis, including integer indices and induction. The distinction is that the order and operations on the modes are specified by their responses and actions before winding degree identifies the resulting arithmetic.
 
-The decisive result is a nonzero transfer from an initially invisible history difference to a later value response. A difference supported on the six histories of four has zero initial value readout, yet its coupling through the complete infinite assembly operator is strictly nonzero. The result persists under small changes of the relevant conditional weights.
+Orthogonality and correlation answer different questions. Degrees two and three give orthogonal functions on the circle. Under a common increment their normalized correlation rate is six, the degree of the cascade. Twice that rate is the excess energy of the pointwise product: 5² − 2² − 3² = 12. The two operations and their energy relations are transported together under changes of scale and orientation.
 
-Writing $Q$ for the weighted value readout and $H$ for the assembly operator, the phenomenon is expressed by a vector $h$ satisfying
+### A probability law on expressions
 
-$$
-Qh=0,\qquad QHh\ne0.
-$$
+Each reduced expression retains input order, brackets and operation type. The set of expressions evaluating to a given value is finite. Specifying the Gaussian mass of that value does not determine how it is distributed among the trees. Theorem 8.1 (p. 58) imposes a consistency condition: an expression must carry the same amplitude when it is used as a child as it did when it was formed. With unit constructor coefficients and product inputs this determines the conditional law.
 
-Arithmetic evaluation consequently discards information that can affect this later response. Eliminating the history-difference component produces an exact integral equation with a memory kernel and an initial-history contribution. This supplies a rigorous mechanism by which generation history enters the dynamics of evaluated quantities.
+At four there are four possibilities for the last operation: 1 + 3, 3 + 1, 2 + 2 and 2 × 2. Each has probability 1/4. The first two admit two choices each for the expression of three. Consequently four of the six trees have probability 1/8 each, the other two probability 1/4 each. Sampling uniformly from the six completed trees would instead give probability 1/6 to multiplication. One can tell the two laws apart by recording only the last operation.
 
-### What distinguishes this construction
+Six is the first value with two possible formation lengths. Under the coherent law, five operations occur with probability 5/7 and four with probability 2/7. These are probabilities of lengths, not of individual trees. Given independent Gaussian increments of variance t, the displacement conditioned on six is a mixture of centred Gaussians of variances 5t and 4t. Its fourth cumulant is 30t²/49. Two trials sharing a tree but drawing fresh increments have uncorrelated displacements, yet their squares have covariance 10t²/49. Conditioning on length removes that dependence (Propositions 8.4–8.5, pp. 63–65).
 
-Circle degree provides a classical arithmetic certification. The additional results come from constructing the correlation source, its native operations, the resolved positive history law and the assembly response together. Direct circle arithmetic supplies the values and their operations; the present construction also supplies normalized history probabilities, conditional information and an explicit evolution that can return hidden history to an observable value.
+### Observation, dissipation and memory
 
-Signed balances, fractions and compatible rational refinements continue the generated arithmetic to its scalar fields. Interval names specify real values with certified precision. Independent natural-source inputs induce balance and ratio laws, so these extensions retain both their operations and their probabilistic source. Finite rational certificates and spectral approximation estimates remain available in the completed state spaces. A Lean companion records the indexed arithmetic and history constructions, their assembly interfaces and formal dependencies.
+For a probability law, observing a value adds the masses of its expressions. For an amplitude vector, the observation pairs its coefficients with the square roots of the conditional probabilities. A difference of equal-valued trees need not cancel under the latter observation. The positive preparations in the opening experiment are chosen to agree under precisely this weighted test.
 
-The concluding discussion treats number systems as outputs of specified formation processes. Comparison with standard number systems certifies those outputs; a particular set-theoretic coding is absent from the generating data. The history resolution also makes a precise distinction between equality of values and equality of formation histories. Their nonzero coupling to later observations shows why that distinction matters mathematically.
+The assembly form weights the squared difference between a parent coefficient and the sum of its two child coefficients. Addition and multiplication specify the parent; the same incidence rule applies to both. With the reverse split rate normalized to one, the Gaussian mass bounds the contribution of a whole value independently of the size of its expression fibre. This gives a nonnegative self-adjoint trace-class operator on the infinite space of expression amplitudes (Proposition 11.2, p. 79). Traces at even degrees recover the probabilities that two independent draws of an expression coincide (Corollary 11.5, p. 82).
+
+**Nonautonomy of evaluation.** Theorem 12.13 (p. 97) holds for every strictly positive conditional law, not just the coherent one. At any prescribed positive assembly time, no map of the initial value coefficients alone reproduces all subsequent readings at that time. The witnessing pair may depend on the time. A visible signal can grow from zero while the total squared norm decreases. Conversely, for the coherent law an infinite-dimensional family of differences dissipates without ever becoming visible to the value observation.
+
+**What an intermediate measurement changes.** Compare an uninterrupted evolution with a second run in which the state is replaced halfway through by the lift of its measured value. The difference of the two responses, paired with the original value input, is the squared norm of the component discarded at the midpoint. Eliminating the unresolved coordinates leaves a memory integral and a separate term carrying the unresolved initial condition. The whole family of compressed evolutions determines the kernel. Its integral measures how much the quadratic cost can be lowered at fixed value; a first-moment condition decides whether the supremum of the savings is attained (Theorem 12.15 and Corollary 12.16, pp. 99–101).
+
+## Reading guide
+
+Page numbers below follow the printed text. Printed page 1 is page 5 in the PDF viewer.
+
+| Question | Where to read |
+| --- | --- |
+| Why distinguish independent draws from a shared change? | Sections 1–3, pp. 1–19; Appendix A, p. 121 |
+| How do two scales determine the window, and how do modes acquire arithmetic operations? | Sections 4–6, pp. 19–51; Appendix B, p. 126 |
+| How can equal values have different expression probabilities and different conditional responses? | Sections 7–10, pp. 51–76; Appendix D, p. 132 |
+| What does the assembly operator retain, and when do value observations suffice? | Sections 11–12, pp. 76–105; Appendix E, p. 139 |
+| How do scalar completion and Hilbert space completion differ? | Section 13, p. 105; Appendix C, p. 129 |
+| How does this account of arithmetic identity compare with other constructions of the natural numbers? | Section 14, p. 118; Appendix F, p. 142 |
+
+For the observability question alone, compare the minimal observable representation (Proposition 12.5, p. 89), the three classes of tests (Proposition 12.7, p. 91) and the dimension calculation at four (Proposition 12.10, p. 94). At equal gains the subsequent value observations have rank two on the six expressions of four. Unequal gains in the specified family raise this rank to three. Allowing labelled adjoints of the constructors instead resolves every coefficient without changing the source.
 
 ## Research subjects and results
 
 ### Paper keywords
 
-Construction of natural numbers; Spectral arithmetic; Gaussian convolution semigroups; Arithmetic expression trees; History-dependent dynamics; Memory kernels.
+Natural numbers; Convolution semigroups; Neumann spectrum; Arithmetic expression trees; Trace-class operators; Memory kernels
 
-### Primary subjects
+### Research subjects and methods
 
-Construction of natural numbers; Arithmetic expression trees; Conditional expectation; Trace-class operators; Non-Markovian dynamics; Memory kernels; Natural-number objects; Peano arithmetic; Unique factorization; Arithmetic expressions; Spectral theory; Gaussian semigroups; Formalized mathematics.
-
-### Research subjects
-
-Foundations of arithmetic; Ordered semirings; Recursive constructions; Arithmetic expression trees; Expression enumeration; Evaluation maps; Finite fibres; Generation histories; Winding number; Circle endomorphisms; Gaussian distributions; Neumann boundary conditions; Conditional variance; Conditional entropy; Scale covariance.
-
-### Methods
-
-Universal algebra; Structural recursion; Spectral decomposition; Heat semigroups; Probability measures; Hilbert spaces; Orthogonal projections; Self-adjoint operators; Trace-class estimates; Contraction semigroups; Integral equations; Projection methods; Gaussian tail bounds; Lean theorem proving; Machine-checked proofs.
-
-### Results and research questions
-
-Spectral construction of natural-number arithmetic; Finite evaluation fibres of arithmetic expressions; Unique factorization on generated arithmetic modes; Exact separation of value and expression-history information; Nontrivial coupling between arithmetic values and expression histories; Trace-class operator from arithmetic expression assembly; Exact memory equation for arithmetic readout; Canonical scale and orientation transport of arithmetic.
+- **Foundations of arithmetic:** natural-number objects; Peano arithmetic; ordered semirings; structural recursion; successor; arithmetic identity; substitution of equals; congruences; evaluation quotients; Euclidean division; unique prime factorization.
+- **Probability and Lie theory:** reversible changes; compact connected Lie groups; faithful irreducible orthogonal representations; Gaussian increments; symmetric convolution semigroups; Lévy–Khintchine representation; autocorrelation; minimal rank; joint infinitesimal correlation.
+- **Spectral and harmonic analysis:** correlation operators; local and integral scales; Neumann boundary conditions; heat semigroups; circle endomorphisms; winding degree; modulation; composition; scale transport; orientation; spectral approximation.
+- **Expression laws:** arithmetic formula trees; ordered binary trees; expression enumeration; conditional formation probabilities; phase fibres; coherent amplitudes; conditional expectation; entropy; covariance; Gaussian mixtures; formation length; fourth cumulants.
+- **Operator theory:** detailed balance; parent–child incidence forms; trace-class estimates; Gaussian tail bounds; Hilbert space compression; adjoints; observability; contraction semigroups; dissipation; memory kernels; Schur complements; quadratic minimization.
+- **Arithmetic extensions and verification:** signed balances; rational ratios; nested intervals; certified real refinements; residue characters; finite precision; Hilbert norm convergence; formalized mathematics; Lean theorem proving.
 
 ### Chinese subject terms
 
-自然数构造; 自然数对象; 皮亚诺算术; 唯一分解; 算术表达式树; 生成历史; 条件期望; 条件熵; 迹类算子; 非马尔可夫动力学; 记忆方程; 形式化数学.
+最小变化；自然数的谱构造；算术身份；可逆变化；内生相关；共同增量；高斯卷积半群；相关尺度；诺伊曼谱；圆周映射；绕数；调制与级联；有序半环；后继与递归；素数不可约性；唯一分解；算术表达式树；生成历史；相位纤维；相干形成；条件概率；条件熵；共同变化响应；详细平衡；迹类算子；观测与耗散；记忆核；舒尔补；算术扩张；谱逼近；Lean 形式化。
 
 ## Public file
 
@@ -109,23 +105,14 @@ Spectral construction of natural-number arithmetic; Finite evaluation fibres of 
 - [SHA-256 checksum](metadata/SHA256SUMS)
 - [Rights](metadata/RIGHTS.md)
 
-This directory provides the public PDF. LaTeX sources and editable research
-files remain outside this repository.
+The [companion Lean library](https://doi.org/10.5281/zenodo.23254521) contains formal results on the Gaussian source, spectral arithmetic, ordered expressions, conditional laws, detailed balance and assembly dynamics. Its theorem index and axiom audit record the scope of the formal proofs. This directory supplies the reading copy of the article; LaTeX sources and editable research files remain outside the repository.
 
 ## Citation and archival records
 
-Jinku Guo. *A Spectral Construction of Natural-Number Arithmetic*. Public
-manuscript, SSRN, 2026. [doi:10.2139/ssrn.7421398](https://doi.org/10.2139/ssrn.7421398).
-
-Public records:
-
-- SSRN record: [Abstract 7421398](https://ssrn.com/abstract=7421398)
-- Zenodo concept DOI: [10.5281/zenodo.22512592](https://doi.org/10.5281/zenodo.22512592)
-
-The Zenodo concept DOI identifies the work across its deposited versions.
-The repository contains the current 106-page manuscript. Git history and
-the file checksum identify the reading copy supplied here.
+Jinku Guo. *Arithmetic from Minimal Change I: The Spectral Formation of Natural Numbers*. 2026. [Zenodo DOI: 10.5281/zenodo.22512592](https://doi.org/10.5281/zenodo.22512592). [SSRN DOI: 10.2139/ssrn.7421398](https://doi.org/10.2139/ssrn.7421398).
 
 ## Research context
+
+[Part II](../prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic/README.md) takes up the two orders of 2 + 3 and asks which distinctions survive composition and remain detectable. [Dynamics of Generated Spectra from Minimal Change](../dynamics-of-generated-spectra-from-minimal-change/README.md) studies weighted spectral evolution and finite observations. The philosophical sources are [Beyond Apparent Paths](../../books/beyond-apparent-paths/README.md) and [The Logical Starting Point of Mathematical Logic and Natural Generation](../the-logical-starting-point-of-mathematical-logic-and-natural-generation/README.md).
 
 [Related research and results](../../topics/generated-arithmetic.md) · [Programme overview](../../README.md) · [Proofs and calculations](https://bookwormseagull1980.github.io/Book-and-Articles/verification.html)

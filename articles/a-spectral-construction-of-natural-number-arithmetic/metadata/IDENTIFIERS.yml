@@ -1,14 +1,29 @@
-title: "A Spectral Construction of Natural-Number Arithmetic"
+title: "Arithmetic from Minimal Change I: The Spectral Formation of Natural Numbers"
 canonical_slug: "a-spectral-construction-of-natural-number-arithmetic"
 identifiers:
   ssrn_doi: "10.2139/ssrn.7421398"
   ssrn_url: "https://ssrn.com/abstract=7421398"
   zenodo_concept_doi: "10.5281/zenodo.22512592"
+related_works:
+  - title: "Arithmetic from Minimal Change II: Prime Decomposition and Stability under Composition"
+    relation: "Part II studies prime decomposition, persistence and spectral geometry"
+    ssrn_doi: "10.2139/ssrn.7650278"
+    ssrn_url: "https://ssrn.com/abstract=7650278"
+    concept_doi: "10.5281/zenodo.23538151"
+  - title: "Beyond Apparent Paths: The Practice of Seeking Truth from Facts"
+    relation: "Philosophical source"
+    concept_doi: "10.5281/zenodo.25118300"
+  - title: "The Logical Starting Point of Mathematical Logic and Natural Generation: Philosophical Ideas, Mathematical and Physical Pictures, and a Research Programme"
+    relation: "Research programme"
+    concept_doi: "10.5281/zenodo.24071580"
+  - title: "Lean Formalization of Arithmetic and Basic Physical Interfaces"
+    relation: "Referenced formal proof library"
+    concept_doi: "10.5281/zenodo.23254521"
 github:
   repository: "https://github.com/bookwormseagull1980/Book-and-Articles"
   path: "articles/a-spectral-construction-of-natural-number-arithmetic"
   branch: "main"
-  updated: "2026-11-14"
+  updated: "2026-12-17"
 pdf:
   filename: "A Spectral Construction of Natural-Number Arithmetic.pdf"
-  pages: 106
+  pages: 150

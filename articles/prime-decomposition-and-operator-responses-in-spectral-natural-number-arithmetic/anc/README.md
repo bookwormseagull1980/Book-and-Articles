@@ -1,11 +1,26 @@
-# Endpoint fixed-point computation
+# The fixed point of diagonal continuation
 
-This supplement accompanies *Prime Decomposition and Operator Responses
-in Spectral Natural-Number Arithmetic*, by Jinku Guo. It evaluates the diagonal
-endpoint-retention equation in Section 6 and certifies the numerical
-bounds in Appendix B.
-The certificate encloses the fixed point of the full infinite series,
-using the manuscript's contraction and truncation estimates.
+Computational supplement to Jinku Guo, [*Arithmetic from Minimal Change II: Prime Decomposition and Stability under Composition*](../README.md).
+
+[Read the paper](../Prime%20Decomposition%20and%20Operator%20Responses%20in%20Spectral%20Natural-Number%20Arithmetic.pdf) | [Certified result](#certified-result) | [Equations and certificate fields](#correspondence-with-the-manuscript)
+
+## What is certified?
+
+At each scale the joint intensity sums the transverse response over all
+ordered positive decompositions of every sum. For a common attenuation
+parameter $u$, the retention map is the ratio of the two intensities,
+with the infrared intensity in the numerator. The diagonal rule uses the
+measured fraction itself as the next parameter. Theorem 7.10 (printed
+p. 82) concerns the fixed point of **that rule**. It is not the supremum
+of retention over the comparison family in Section 8.
+
+The contribution at sum three sets the leading scale of the ratio. The
+first dependence on attenuation occurs at sum five: the two orders of
+$1+4$ have a proper factorization in one entry, while neither entry
+in $2+3$ does. Both kinds of input are included in each evaluation.
+The calculation bounds the fixed point of the **infinite series** by
+adding rigorous iteration and omitted-tail bounds to an interval
+computed with finitely many shells.
 
 The supplied certificates were computed with program version **1.1.0**
 under **CPython 3.12.14**. The calculation is deterministic and uses the
@@ -16,10 +31,10 @@ two certificate files.
 
 | File | Purpose |
 | --- | --- |
-| `certify_endpoint_fixed_point.py` | Outward-rounded interval computation and archive verification |
-| `test_endpoint_intervals.py` | 22 tests of interval arithmetic, certificate reproduction, and input validation |
-| `endpoint_fixed_point_v1.json` | Primary certificate, 220 decimal digits and cutoff 30 |
-| `endpoint_fixed_point_check_v1.json` | Repeat certificate, 260 decimal digits and cutoff 32 |
+| [`certify_endpoint_fixed_point.py`](certify_endpoint_fixed_point.py) | Outward-rounded interval computation and archive verification |
+| [`test_endpoint_intervals.py`](test_endpoint_intervals.py) | 22 tests of interval arithmetic, certificate reproduction, and input validation |
+| [`endpoint_fixed_point_v1.json`](endpoint_fixed_point_v1.json) | Primary certificate, 220 decimal digits and cutoff 30 |
+| [`endpoint_fixed_point_check_v1.json`](endpoint_fixed_point_check_v1.json) | Repeat certificate, 260 decimal digits and cutoff 32 |
 | `README.md` | Reproduction instructions, method, and manuscript correspondence |
 
 Each JSON file records the program and Python versions, decimal precision,
@@ -57,6 +72,8 @@ python -B certify_endpoint_fixed_point.py --digits 220 --cutoff 30 --output reco
 python -B certify_endpoint_fixed_point.py --digits 260 --cutoff 32 --output recomputed_check.json
 ```
 
+Do not combine `--verify` with `--digits`, `--cutoff` or `--output`.
+Fresh runs require at least 220 digits and a cutoff of at least 30.
 The output file is created exclusively in an existing directory. An
 existing file is left unchanged. With neither `--output` nor `--verify`,
 the program prints the calculation without saving it. `--help` lists the
@@ -90,7 +107,7 @@ fields include the derivative majorants and the difference between the
 first two iterates.
 
 The following upper bounds are rounded upwards from the archived interval
-endpoints and correspond to the certificate table in Appendix B.
+endpoints and correspond to Table 4 (printed p. 135).
 
 | Last shell | Decimal precision | Second-iterate width | Iteration error | Truncation error |
 | --- | --- | --- | --- | --- |
@@ -103,21 +120,47 @@ less than `6.16e-144` in each run.
 
 ## Correspondence with the manuscript
 
-Equation numbers refer to the accompanying manuscript.
+Section 7 defines the joint intensity and the two scales. Appendix B
+derives the contraction, tail estimates and numerical enclosure. References
+below use the printed pagination of the 204-page PDF; the PDF page number
+is five greater. The last column names functions in the source or fields in
+the two JSON files. The interval-valued quantities are nested under
+`intervals`, with decimal strings `lower` and `upper`.
 
-| Mathematical quantity | Manuscript | Implementation or JSON field |
+| Mathematical quantity | Equation (printed page) | Implementation or JSON field |
 | --- | --- | --- |
-| Transverse coefficient and shell sum | (6.67), (B.59) | `weight`, `weight_sum` |
-| Full-spectrum response | (6.68) | `make_retention`, using the exact finite divisor sieve `decomposition_values` |
-| Dimensionless UV/IR parameters | (6.69) | `beta_uv`, `beta_ir` |
-| Endpoint-retention map | (6.70) | `make_retention` |
-| Response-derivative bounds and contraction | (B.62)-(B.65) | `response_majorant`, `B_uv`, `B_ir`, `contraction_majorant` |
-| Iteration error | (B.67) | `iteration_error_bound` |
-| Fixed-point bracket and displayed error | (B.68)-(B.69) | `fixed_point`, `absolute_error_from_displayed_value_upper` |
-| Geometric tail estimates | (B.73) | `gaussian_tail` |
-| Map and fixed-point truncation errors | (B.74)-(B.75) | `map_error_bound`, `truncation_error_bound` |
-| Exponential remainder | (B.76) | `exp_point` |
-| Total enclosure | (B.77) | `fixed_point` |
+| Transverse coefficient and shell sum | 7.77 (73), B.68 (132) | `weight`, `weight_sum` |
+| Joint response intensity and its untruncated series | 7.75 (73), 7.78 (74), B.75 (133) | `make_retention`, using the exact finite divisor sieve `decomposition_values` |
+| Dimensionless UV/IR parameters | 7.85 (77) | `beta_uv`, `beta_ir` |
+| Retention map (ratio of intensities) | 7.87 (77) | `make_retention` |
+| Response-derivative bounds and contraction | B.71-B.74 (132-133) | `response_majorant`, `B_uv`, `B_ir`, `contraction_majorant` |
+| Iteration error | B.76 (133) | `iteration_error_bound` |
+| Fixed-point bracket and displayed error | B.77-B.78 (133) | `fixed_point`, `absolute_error_from_displayed_value_upper` |
+| Geometric tail estimates | B.82 (134) | `gaussian_tail` |
+| Map and fixed-point truncation errors | B.83-B.84 (134) | `map_error_bound`, `truncation_error_bound` |
+| Exponential remainder | B.86 (134) | `exp_point` |
+| Total enclosure | B.87 (134) | `fixed_point` |
+
+## Reading a certificate
+
+1. Check `script_sha256` against the bytes of [the certifier](certify_endpoint_fixed_point.py).
+   Both runs use the same source. The precision and the last retained
+   shell are recorded in `decimal_precision` and `truncation_N`.
+2. Inspect `contraction_majorant.upper`. This is an upper bound on the
+   contraction modulus, not the fixed point. The bounds for both
+   derivatives include the corresponding infinite tails.
+3. Compare `kappa_1` and `kappa_2`, the first two iterates of the
+   truncated map from zero. The top-level field
+   `second_iterate_interval_width_upper` bounds rounding uncertainty in
+   the second iterate. It does not bound the distance to the fixed point.
+4. The enclosure `fixed_point` includes the margins
+   `iteration_error_bound` and `truncation_error_bound`. The latter
+   converts the uniform map error to a root error. An additional enclosure,
+   `one_step_fixed_point`, is checked for overlap.
+5. The top-level `absolute_error_from_displayed_value_upper` concerns
+   the rounded value printed in the paper. Each of the ten tests in
+   `claims` must hold. The verification command checks this by recomputation,
+   not by accepting the stored value of `all_claims_verified`.
 
 ## Enclosing arithmetic
 
@@ -187,7 +230,7 @@ overwrite protection.
 The 260-digit run repeats the same algorithm at a larger cutoff and
 precision. The rational tests and the separate Decimal exponential check
 the elementary enclosures by different calculations. Together with the
-analytic tail and contraction estimates in Appendix B, the interval
+analytic tail and contraction estimates in the paper, the interval
 calculation certifies the fixed point of the stated diagonal
 self-consistency equation. Its arithmetic uses Python's integer and
 Decimal implementations.

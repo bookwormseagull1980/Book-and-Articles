@@ -1,158 +1,108 @@
-# Prime Decomposition and Operator Responses in Spectral Natural-Number Arithmetic
+# Arithmetic from Minimal Change II: Prime Decomposition and Stability under Composition
 
 Author: [Jinku Guo](https://orcid.org/0009-0000-6600-6171)
 
-Work type: Research article with a computational supplement
+Research article · 204 pages · 17 December 2026
 
-SSRN: [Abstract and download page](https://ssrn.com/abstract=7650278)
+[Read or download the PDF](Prime%20Decomposition%20and%20Operator%20Responses%20in%20Spectral%20Natural-Number%20Arithmetic.pdf) · [Computational supplement](anc/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.23538151) · [SSRN](https://ssrn.com/abstract=7650278)
 
-Zenodo: [10.5281/zenodo.23538151](https://doi.org/10.5281/zenodo.23538151)
+What can still be distinguished about two inputs once their sum is known? Adding two and three gives five in either order. If the two orders carry amplitudes of equal magnitude, even observing which one occurs gives no information about their relative sign. Yet the sign can decide whether a subsequent operation dissipates part of the input.
 
-Current repository copy: [main](https://github.com/bookwormseagull1980/Book-and-Articles/tree/main/articles/prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic)
-
-Updated: 15 November 2026.
-
-## Prime factorization as an operator problem
-
-A prime is recognized algebraically by the impossibility of a nontrivial multiplicative factorization. Here the same prime modes can also be recovered by an explicit operator on decomposition words. Its degree-one eigenvalue is d(n)-2, where d(n) counts positive divisors. The zero eigenspace is the prime subspace, and heat evolution approaches its orthogonal projector with sharp operator error exp(-tau).
-
-| Structure | Concrete result | Information made available |
-| --- | --- | --- |
-| Multiplicative cascade | Irreducible modes and unique prime occupations | Which prime directions occur in a value |
-| Augmentation cotangent space | Residue classes of prime generators give its canonical basis | The first-order algebraic directions of multiplication |
-| Decomposition Hodge operator | Degree-one prime kernel and quantitative heat and resolvent projectors | Operator localization of the same prime sector |
-| Symmetric and exterior occupations | Zeta and reciprocal-zeta traces in their convergence domains | Multiplicity and signed square-free occupation |
-| Faithful additive input space | Intertwining with multiplicative central parity | The relative input information needed to compare the two operations |
-
-The identifications connect a mode, its cotangent residue class and its one-word bar vector through specified maps. The value of the construction is that these descriptions remain linked to the arithmetic source and Gaussian response. The detailed sections below give the maps, normalizations, estimates and counting applications.
+[Part I: The Spectral Formation of Natural Numbers](../a-spectral-construction-of-natural-number-arithmetic/README.md) studies when different expressions may be substituted for one another in arithmetic. Part II keeps the ordered inputs and asks which differences survive further operations and which of those differences an observation can still detect.
 
 ## Abstract
 
-We study prime decomposition and ordered additive inputs on a spectral natural-number
-carrier with its Gaussian correlation response. The degree-one decomposition Laplacian
-has the prime subspace as its kernel and a complementary gap of exactly one. It gives
-sharp heat and resolvent approximations to the prime projection with summable Gaussian
-trace errors. Prime residue classes form the augmentation cotangent basis. A faithful
-extension of addition retains relative inputs through a prime-charge defect. Its central
-character relates input multiplicative parity to the parity of the sum, and Schur
-reduction gives the transverse contribution to the inverse response. Symmetric and
-exterior occupations retain logarithmic arithmetic energy and evaluated quadratic
-energy. Prime-direction transfer and mutually inverse square-dilation transforms connect
-their signed scale responses. Decomposition attenuation changes relative additive inputs
-and enters a joint positive trace. Under diagonal self-consistency its endpoint map has
-a unique stable fixed point whose enclosure includes the infinite-series tail. Complete
-compact Laplace realizations of square energy and quadratic shell capacity have
-dimension three. In the stated spherical and central-sign classes, the coefficient
-functions admit a common Gaussian history calculus. Occupation traces and classical
-boundary arguments recover Bertrand's theorem, the prime-number asymptotic and
-square-free sign densities on the generated carrier.
-
-## Research overview
-
-### Making prime structure accessible to operators
-
-Prime factorization is usually stated as an algebraic property of integers. This paper builds an operator theory in which prime directions can also be isolated by a heat flow, occupation traces can read their multiplicative structure, and additive operations retain the relative inputs that a numerical sum suppresses. All these constructions arise from the same spectral natural-number arithmetic and its Gaussian response.
-
-The arithmetic carrier has native modulation and cascade operations. Cascade irreducibles are its prime modes. Their residue classes form the canonical basis of the augmentation cotangent space. Corresponding one-word vectors form the prime subspace recovered by the degree-one decomposition Hodge operator. The paper proves these identifications between the relevant objects and spaces.
-
-### Quantitative prime localization
-
-The decomposition complex records nonunit factor words and their merging operations. Its closed Hodge form defines a self-adjoint operator. On a degree-one vector of value $n>1$, the eigenvalue is
-
-$$
-\mathrm d(n)-2,
-$$
-
-where $\mathrm d(n)$ counts positive divisors. Its kernel consists exactly of prime vectors. The smallest positive eigenvalue is one, attained at prime squares. Consequently the heat flow approaches the prime projection with the sharp operator-norm error
-
-$$
-\bigl\|e^{-\tau\Delta_1}-P_{\mathrm{pr}}\bigr\|=e^{-\tau}.
-$$
-
-The resolvent gives a second quantitative prime projector. Gaussian weighting makes the associated trace errors summable. Prime recognition is therefore represented by an explicit spectral operator with a known gap and convergence rate.
-
-### Occupation traces and the interface between operations
-
-Symmetric occupation coordinates retain arbitrary prime exponents. Exterior coordinates retain square-free occupations and their graded sign. Logarithmic occupation energy gives Dirichlet traces, while the original quadratic energy gives Gaussian traces. The Euler product and reciprocal zeta function are recovered through these related occupation realizations. Exterior parity supplies the internal origin of the Mobius coefficients.
-
-The additive construction preserves information of a different kind. On a fixed-sum fibre, the longitudinal direction records the evaluated sum and the transverse directions record differences between ordered inputs. A faithful extension retains these relative inputs and the associated prime-occupation defect. Its character identity intertwines the two input central parities with the output parity and the defect character.
-
-This is a substantive connection between addition and multiplication. The multiplicative sign is transported exactly through an additive operation once its defect data are retained. A canonical common-factor decomposition further organizes two inputs into a common occupation and two coprime legs, with the corresponding Gaussian scale transformation.
-
-Prime-direction creation gives exact signed dilation identities. The paper develops these identities before taking absolute values, preserving the signs that unsigned capacity estimates would otherwise remove. Mellin analysis then connects the Gaussian readout to the Dirichlet and zeta representations.
-
-The scalar continuation is compatible with these operators. Finite signed prime charges represent positive generated rationals, with reciprocal given by charge reflection. Unique positive roots subdivide the normalized Gaussian response, and certified rational limits determine its continuous nonnegative parameters. Canonical spectral transport commutes with these extensions.
-
-### Full-spectrum response and geometric realizations
-
-Normalized endpoint states define a retention response. Under diagonal self-consistency, its input attenuation is required to equal the returned retention. The paper proves existence, uniqueness and stability of the resulting fixed point for the complete infinite spectrum. Explicit tail bounds and rational enclosures certify its numerical evaluation. The first surviving shell explains the characteristic small scale of the fixed point, and the full-spectrum analysis controls the corrections.
-
-The representation extensions retain equally explicit comparison classes. A compact Laplace realization reproducing quadratic shell energy and quadratic shell capacity has counting exponent three-halves, which fixes its dimension to three by Weyl asymptotics. In the round-sphere affine energy-capacity class, the projective realization and its central-sign lift lead to the corresponding minimal half-spin representation.
-
-The counting appendices derive Bertrand's theorem and the prime-number asymptotic within the spectral carrier. Central binomial estimates, positive Fock boundary phases and the Tauberian passage are connected to the generated prime coordinates. These applications show how finite prime localization and infinite analytic readout coexist in one theory.
-
-### History-sensitive additive response
-
-Decomposition attenuation distinguishes ordered input pairs even when their sum
-is fixed. At sum five, the paper computes the transverse response explicitly.
-Its lift to the recursive history source has squared compression defect
-$(1-e^{-\tau})^2/4$. The root channels have equal mass, while the child
-histories retain their original conditional probabilities. This gives a
-quantitative example of information retained by the complete history pairing
-and lost under separate value readouts.
-
-The representation construction also evaluates coefficients and states on the
-same ordered Gaussian increments. Their shared dependence gives a positive
-Jacobian Gram, mixed coefficient–state derivatives and exact two-time pairings.
-Unitary transport preserves the connected additive response eigenvalues
-$2m(k-m)$. The Gaussian number action, factor-word decomposition and transported
-additive evolution retain their distinct generators and parameters.
-
-### The resulting mathematical tools
-
-The paper provides a prime projector with sharp quantitative control, compatible symmetric and exterior traces, a faithful additive relative-input space, exact central-character transport, signed dilation identities and a certified infinite-spectrum fixed point. These are reusable constructions for studying arithmetic response. In particular, they preserve factorization, signs and additive input information before a scalar sum is formed. That retained structure is the distinctive resource offered to subsequent work on arithmetic cancellation and scale-dependent estimates.
-
-The conclusion gives the generative interpretation in terms of the operator results: intertwining identities specify which formation relations survive representation changes, while retained relative inputs and return terms quantify information identified by scalar readout.
-
-## Research subjects and results
+Counting proper factorizations and measuring the probability that a reduced arithmetic expression ends in multiplication give two tests for primality. On integers greater than one, both vanish precisely at the primes. The first is the eigenvalue of the degree-one decomposition Laplacian and has a uniform gap on composites; the second can be arbitrarily small there. We use the factorization count to study loss under operations that preserve the sum of two positive integers. For an adjoint-closed monoid of contractions on a Hilbert space, the greatest lower bound of the Gram operators is the orthogonal projection onto the common lossless subspace. This projection determines the contrast recoverable by a bounded linear observation when the test can be chosen after the preceding operation. For common prime-charge actions, longitudinal phase shifts and the unitary and dissipative flows generated by the factorization count, we compute this projection explicitly. At every sum k ≥ 5 the surviving vectors are precisely the antisymmetric combinations of ordered pairs in which neither entry admits a proper factorization. The sum observation misses these vectors, whereas an ordered coefficient can detect them. Transferring a unit between summands with amplitudes determined by the additive interaction energy gives the angular momentum relations. If the shifted energies and coefficient multiplicities exhaust the scalar Laplace spectrum of a closed connected Riemannian manifold up to finitely many exceptions, they determine the round three-sphere or its antipodal quotient, according to the degrees retained.
 
 ### Paper keywords
 
-Spectral arithmetic; Prime factorization; Hodge Laplacian; Prime projection; Fock space; Möbius function; Riemann zeta function; Spectral geometry.
+Prime decomposition; Hilbert complexes; Semigroups of contractions; Observability; Dirichlet series; Angular momentum; Spectral rigidity.
 
-### Primary subjects
+## Reading guide
 
-Prime factorization; Hodge Laplacian; Prime projection; Möbius function; Riemann zeta function; Fock space; Prime numbers; Prime number theorem; Spectral gap; Heat semigroups; Dirichlet series; Arithmetic quantum statistical mechanics.
+Page numbers use the printed pagination. Add five if counting from the PDF cover. Figure 1 on page 2 connects the example at five to both arithmetic operations.
 
-### Research subjects
+| Starting question | Where to read |
+| --- | --- |
+| What does proper factorization measure that the expression law does not? | Sections 3–4, pp. 4–28; Proposition 5.5, p. 34 |
+| How can an operation change the inputs without changing their sum? | Sections 5.3–5.8, pp. 32–45 |
+| Where do Euler factors, arithmetic signs and the Gaussian Mellin factor enter? | Section 6, pp. 45–62 |
+| Can a change of scale offset the effects of attenuation? | Sections 7.8–7.12, pp. 71–86 |
+| What remains after any admissible sequence of comparisons? | Section 8, pp. 86–96; for the opening example, start at p. 90 |
+| How do spin, coefficient multiplicity and scalar spectral rigidity enter? | Theorem 5.8, p. 38; Section 9, pp. 96–106 |
+| Does restoring the law of a random change restore the ability to predict its outcome? | Section 10, pp. 106–115 |
+| Which arithmetic questions depend on information that the norm alone cannot supply? | Section 11, pp. 115–117; Appendices G–H, pp. 175–185 |
 
-Multiplicative arithmetic; Square-free integers; Euler products; Möbius inversion; Liouville function; Symmetric Fock space; Fermionic Fock space; Exterior algebra; Augmentation ideals; Cotangent spaces; Bar complexes; Harmonic vectors; Additive decompositions; Primitive pairs; Weyl asymptotics.
+## Research overview
 
-### Methods
+### Four ways to form five
 
-Homological algebra; Operator semigroups; Resolvent approximation; Spectral projections; Heat trace estimates; Gaussian regularization; Occupation-number representation; Graded traces; Dilation identities; Common-factor decomposition; Charge-defect identities; Fixed-point theorems; Interval enclosures; Mellin transforms; Tauberian theory.
+The ordered pairs at sum five are (1, 4), (2, 3), (3, 2) and (4, 1). The two outer positions contain the composite input 4 = 2 × 2. A loss mechanism that counts proper factorizations acts there, but leaves the two middle positions undamped. Write ξ₊ and ξ₋ for the normalized sum and difference of the middle two basis vectors.
 
-### Results and research questions
+A phase shift through an angle θ on the common sum line mixes these positions. At θ = π it sends ξ₊ entirely into the outer positions. The difference ξ₋ is orthogonal to the sum line and stays where it was. If attenuation acts *after* the phase shift, the respective losses of squared norm are
 
-Prime numbers as degree-one Hodge zero modes; Sharp heat and resolvent approximations to the prime projection; Exact unit spectral gap in a decomposition Laplacian; Euler products and Möbius coefficients from occupation traces; Additive charge defects and multiplicative parity; Common-factor scale identities for signed arithmetic responses; Stable fixed point of the full Gaussian endpoint response; Three-dimensional Weyl counting from square energy and quadratic shell capacity.
+- **Symmetric input:** (1 − exp(−t)) sin²(θ/2).
+- **Antisymmetric input:** zero.
+
+At t = log 2 and θ = π the first loss is one half. Reversing the operations gives zero loss for both inputs. The phase shift preserves every norm; what changes is the part of the input subsequently exposed to attenuation. Equations (8.9)–(8.10) also give a second comparison. The surviving difference has guaranteed contrast zero for the sum observation and 1/√2 for the coefficient of (2, 3).
+
+### Two prime tests with different stability
+
+The ordered word (2, 6), its reversal (6, 2) and the word (3, 4) all evaluate to twelve. Each contains two copies of the prime two and one of three. Prime occupation forgets order and grouping. In the reduced bar complex, adjacent factors merge; in degree one, the corresponding Hodge Laplacian counts the proper ordered factorizations of a nonunit mode.
+
+For n > 1 this eigenvalue is d(n) − 2, where d(n) counts positive divisors. Prime modes span the kernel. Prime squares attain the smallest positive eigenvalue, one. Consequently the heat operator at time τ approximates the prime projection with operator-norm error exp(−τ). Theorem 4.1 identifies the homology with the exterior algebra on the prime generators; Theorem 4.11 gives the quantitative localization.
+
+A different measurement samples an expression of the given value and asks whether its last operation was multiplication. At a prime the answer is always no. At the square of a prime p, multiplication accounts for just one of the p² equally weighted last steps. The probability 1/p² tends to zero although the Laplacian eigenvalue stays equal to one. The second test therefore gives strong convergence to the prime projection under its heat flow, without operator-norm convergence.
+
+### Prime occupations, signs and changes of scale
+
+The logarithmic energy of a product is the sum of the energies of its prime factors, counted with multiplicity. The Gaussian weight instead uses the square of the evaluated degree. Inserting a prime p scales that square by p². Tracking the same prime exponents under both rules relates dilation of a Gaussian profile to multiplication in a Dirichlet series.
+
+Symmetric occupations carry Liouville parity. Restricting to square-free occupations gives the Möbius sign, and square-divisor transforms connect the two responses. For a Dirichlet character χ the occupation trace gives the Euler product for L(s, χ) in the half-plane Re s > 1. Marking prime powers before taking the trace gives the logarithmic derivative with a minus sign. For primitive characters the Gaussian test of the appropriate parity supplies the real factor by Mellin transformation. Propositions 6.2 and 6.5 distinguish the arithmetic selection from the analytic completion.
+
+**Local factors and the Langlands programme.** Section 6 provides an entry point to the abelian case, GL(1): a local factor at each prime, the real Gaussian Mellin integral and the global functional equation of a Dirichlet L-function. The [local-to-global guide](../../topics/prime-operators.md#local-factors-and-cancellation) distinguishes this calculation from a general correspondence. Section 11 formulates the generalized Riemann hypothesis (GRH) as a question about cancellation after analytic continuation.
+
+### Persistence under composition
+
+For a monoid of contractions closed under adjoints, denote by Q the projection onto the vectors whose norms all its members preserve. Theorems 8.1 and 8.2 identify the common Gram lower bound and the contrast guaranteed after an arbitrary prior operation. The order of choice is essential: the observer knows which operation has acted and may choose the next test accordingly. The bound need not be attained.
+
+Sum and product determine an unordered pair. The specified charge actions resolve products, and the remaining ambiguity is interchange. From sum five onwards the surviving subspace consists of antisymmetric combinations supported on pairs with no properly factorizable entry. The unit is allowed. At sum five, admitting an extra relative phase rotation couples the previously protected difference to the symmetric input. Its mean loss is then (1 − exp(−τ))/2 (Proposition 9.7). Recording a phase and applying it to a preparation have different consequences.
+
+### What the Gaussian response measures
+
+At fixed sum five the odds of decomposition count one against count zero in the joint response are 13 exp(−u)/17. Changing the Gaussian scale changes how often five occurs, but it cannot change these conditional odds. Even after an adjustment restoring the mean square degree, the normalized amplitude varies with the attenuation parameter u (Theorem 7.6).
+
+Under the diagonal continuation rule a retained intensity fraction determines the next attenuation. The unique fixed point minimizes the sum of the instantaneous squared error and accumulated dissipation (Theorem 7.10 and Proposition 7.13). This stationary value differs from the sharp, unattained supremum over unrestricted compositions of the prescribed operations (Theorem 8.6).
+
+### Spin, scalar spectra and geometric rigidity
+
+Moving one unit from n to m at fixed sum k = m + n has squared amplitude m(n − 1). The coefficient comes from the additive interaction energy after removal of the transferred unit. The resulting raising and lowering operators realize spin (k − 2)/2 on the k − 1 ordered positions. At k = 5 the three successive weights are √3, 2 and √3. Neither individual spin modules nor their products replace arithmetic evaluation.
+
+At degree d = k − 1 the phase translation and character multiplier generate all d² matrix units. A single Gaussian coefficient vector is cyclic for the simultaneous action across degrees (Theorem 9.1). Mixed comparisons at heat times t and 2t test whether the same energy acts on those coefficients (Proposition 9.2).
+
+Geometry requires an additional hypothesis. Theorem 9.3 concerns a smooth closed connected Riemannian manifold whose scalar Laplace spectrum, including multiplicities, differs at most by finitely many insertions or deletions from the list (d² − 1)/L² with multiplicity d². All positive degrees give the round three-sphere of radius L; only odd degrees give its antipodal quotient. In either case no exceptional eigenvalues remain. The counting exponent alone would fix only the dimension.
+
+### Restoration of a law and prediction of an outcome
+
+For independent standard Gaussian increments X and Y, (X − Y)/√2 has their common law. Its square contains the product −XY, which neither conditional mean recovers. At phase π/4 and fixed nonzero increment scale, the earlier record improves the prediction of the specified non-scalar additive response but removes less than half the mean-square error incurred by using the expression alone (Theorem 10.5). The surviving difference at sum five is an example where a positive prediction error coexists with preservation of norm.
+
+### Counting applications
+
+Appendices G and H recover Bertrand's theorem, the prime-number asymptotic and the density 3/π² of each nonzero Möbius sign. The last section distinguishes these results from the open Goldbach and generalized Riemann hypotheses.
+
+## Research subjects and results
+
+### Search terms by field
+
+- **Prime decomposition and homology:** unique factorization; prime modes; augmentation ideal; cotangent space; reduced bar complex; Koszul resolution; Hilbert complexes; Hodge Laplacian; harmonic representatives; spectral gap; heat semigroups; resolvent approximation.
+- **Analytic number theory:** prime valuations; Dirichlet convolution; von Mangoldt function; prime powers; Bohr transform; Euler products; Liouville function; Möbius inversion; symmetric and exterior Fock spaces; Dirichlet characters; Gauss sums; Poisson summation; Mellin transforms; Tauberian theory; prime number theorem.
+- **Dynamics and observation:** ordered sums; arithmetic expression trees; Schur complements; Gaussian response; dissipative evolution; semigroups of contractions; common lossless subspace; persistent distinguishability; operator order; phase-averaged dissipation; constrained variation; interval arithmetic.
+- **Representations and geometry:** phase translation; unitary operator bases; angular momentum; SU(2); Gaussian doublet; symmetric powers; spin Casimir; cyclic vectors; matrix coefficients; Laplace spectrum; heat trace; Weyl asymptotics; spectral rigidity; round three-sphere; real projective space.
+- **Probability:** conditional expectation; Gaussian increments; variance restoration; prediction error; Hoeffding decomposition; interaction terms.
 
 ### Chinese subject terms
 
-素数; 素因数分解; 素数定理; 霍奇拉普拉斯算子; 精确谱隙; 素数投影; 莫比乌斯函数; 黎曼ζ函数; 福克空间; 欧拉乘积; 分解同调; 平方自由数.
-
-### Search aliases
-
-Mobius function; Moebius function; Prime decomposition.
-
-## Relation to the companion article
-
-This article develops the decomposition and occupation structures on the
-arithmetic system constructed in
-[A Spectral Construction of Natural-Number Arithmetic](../a-spectral-construction-of-natural-number-arithmetic/README.md).
-The companion article provides the correlation source, native arithmetic,
-ordered expression histories and canonical spectral transport. The present
-article treats prime localization, additive relative inputs, occupation signs,
-endpoint responses and representation fibres.
+最小变化；自然数的谱表示；素数分解；素数投影；霍奇拉普拉斯算子；素因子占据数；欧拉乘积；莫比乌斯函数；狄利克雷特征；高斯相关；有序加法分解；相干叠加；耗散；共同无损子空间；持续可辨识性；角动量；自旋表示；谱刚性；三维球面；预测误差。
 
 ## Public Files
 
@@ -163,31 +113,15 @@ endpoint responses and representation fibres.
 - [SHA-256 checksums](metadata/SHA256SUMS)
 - [Rights](metadata/RIGHTS.md)
 
-The `anc` directory contains the endpoint fixed-point verification program,
-two interval certificates and the accompanying test suite. The supplement's
-README specifies the recorded Python version and reproduction procedure.
+The [supplement](anc/README.md) includes a Python program, tests and two interval certificates. Calculations at 220 and 260 decimal digits enclose the fixed point of the infinite series for the stated diagonal rule. The bounds include rounding, iteration error and the omitted tail. They do not address unrestricted compositions.
 
 ## Citation and Related Records
 
-Jinku Guo. *Prime Decomposition and Operator Responses in Spectral Natural-Number
-Arithmetic*. SSRN, 2026. [doi:10.2139/ssrn.7650278](https://doi.org/10.2139/ssrn.7650278).
+Jinku Guo. *Arithmetic from Minimal Change II: Prime Decomposition and Stability under Composition*. 2026. [Zenodo DOI: 10.5281/zenodo.23538151](https://doi.org/10.5281/zenodo.23538151) · [SSRN DOI: 10.2139/ssrn.7650278](https://doi.org/10.2139/ssrn.7650278).
 
-- SSRN record: [Abstract 7650278](https://ssrn.com/abstract=7650278)
-- Zenodo record: [10.5281/zenodo.23538151](https://doi.org/10.5281/zenodo.23538151)
+- [Part I: The Spectral Formation of Natural Numbers](../a-spectral-construction-of-natural-number-arithmetic/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.22512592) · [SSRN](https://doi.org/10.2139/ssrn.7421398)
+- [The Logical Starting Point of Mathematical Logic and Natural Generation](../the-logical-starting-point-of-mathematical-logic-and-natural-generation/README.md)
+- [Beyond Apparent Paths: The Practice of Seeking Truth from Facts](../../books/beyond-apparent-paths/README.md)
+- [Lean Formalization of Arithmetic and Basic Physical Interfaces](https://doi.org/10.5281/zenodo.23254521)
 
-The repository contains the current 130-page manuscript and its computational
-supplement. Git history and checksums identify the files supplied here.
-
-Related records cited in the manuscript:
-
-- Companion article, SSRN DOI: [10.2139/ssrn.7421398](https://doi.org/10.2139/ssrn.7421398)
-- Companion article, Zenodo concept DOI: [10.5281/zenodo.22512592](https://doi.org/10.5281/zenodo.22512592)
-- Lean proof library, concept DOI: [10.5281/zenodo.23254521](https://doi.org/10.5281/zenodo.23254521)
-
-These identifiers belong to the companion article and proof library,
-respectively. The present article's SSRN and Zenodo records are listed separately
-above.
-
-## Research context
-
-[Related research and results](../../topics/prime-operators.md) · [Programme overview](../../README.md) · [Proofs and calculations](https://bookwormseagull1980.github.io/Book-and-Articles/verification.html)
+[Prime operators](../../topics/prime-operators.md) · [Programme overview](../../README.md) · [Proofs and calculations](https://bookwormseagull1980.github.io/Book-and-Articles/verification.html) · [Repository copy](https://github.com/bookwormseagull1980/Book-and-Articles/tree/main/articles/prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic)

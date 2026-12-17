@@ -1,75 +1,61 @@
-# Generated Arithmetic and Histories
+# From reversible change to arithmetic identity
 
-Classical natural-number constructions determine values and their arithmetic.
-This construction also retains how a value was produced. The distinction is
-mathematical: two expressions can agree in value while carrying different
-internal observables and different responses under assembly.
+Adding one to six gives seven. It makes no difference whether the six was obtained by addition or multiplication. In a measurement of the time, displacement or energy associated with its formation, the same substitution may matter. [Arithmetic from Minimal Change I](../articles/a-spectral-construction-of-natural-number-arithmetic/README.md) studies when each description suffices.
 
-## From correlation to arithmetic
+## How to read the construction
 
-Minimal unbiased compositional change selects a rotation plane and a Gaussian
-law. Local information and normalized total correlation determine the finite
-window used in the construction. Preservation of constants selects the Neumann
-closure within the separated homogeneous local boundary class. Its spectral
-responses order an initially unlabelled family of modes.
+| Question | Mathematical comparison | Part I, printed pages |
+| --- | --- | --- |
+| What does a change have in common with another change? | The difference of independent increments versus the response of several inputs to one increment | 1–19 |
+| Where does a discrete order come from? | Local and integral correlation scales, constant preservation and the Neumann heat response | 19–29 |
+| How can a mode act on another mode? | Pointwise multiplication and composition of oriented circle maps | 29–51 |
+| Which expressions share one value? | Evaluation of ordered trees, the induced congruence and conditional probabilities | 51–76 |
+| Can a later reading recover a hidden difference? | Parent–child incidence, evolution, compression and memory | 76–105 |
+| How much information does a finite record certify? | Scalar precision, finite support and Hilbert norm error | 105–118 |
 
-After orientation, pointwise modulation and composition define the two native
-operations. Modulation by the first positive mode gives successor. These
-operations yield an ordered Peano semiring with unique prime factorization.
-Winding degree then supplies its numerical certification. The modes retain
-quadratic spectral energy and canonical scale and orientation transport.
+## Correlation, order and composition
 
-## What an arithmetic value leaves unresolved
+Drawing two increments independently and subtracting them gives the autocorrelation law. For symmetric increments their difference has the same law as their sum. Comparing how several inputs respond to a **single** increment instead gives a Gram kernel. Its minimum real rank is two in the class of faithful irreducible orthogonal actions of nontrivial compact connected Lie groups with nontrivial weakly continuous symmetric convolution semigroups on their Lie algebras. The equality case selects a rotation plane and a Gaussian tangent law up to scale.
 
-Ordered expressions retain brackets, operation labels and ordered inputs. Every
-value has a finite expression fibre. A pure sum producing six has six unit
-leaves, while an expression multiplying three by two has five. Their root
-energy is the same, but the corresponding internal quadratic defects are
-thirty and thirty-one. These are distinct data on a common value fibre.
+The local and integral correlation scales fix an interval. Within the separated, nondegenerate homogeneous local boundary class, preserving constants selects the Neumann operator. Its heat response orders the modes. After orientation, multiplying two circle maps pointwise adds their winding degrees; composing the maps multiplies them. Modulation by the first positive mode is successor. These operations produce an ordered semiring with recursion and unique factorization.
 
-Equal root-channel weights and independent subhistory assembly determine the
-conditional history law used in the paper. Conditional expectation separates
-value observables from internal history differences. Exact variance and entropy
-identities quantify the information retained by this separation.
+The two modes of degrees two and three are orthogonal. Their responses to a common increment nevertheless have normalized correlation rate six. This rate is the degree of the composition and half the excess energy of the pointwise product: 5² − 2² − 3² = 12.
 
-## Histories affect subsequent response
+## Four, six and seven
 
-The complete history space carries a nonnegative self-adjoint trace-class
-assembly operator. Its contraction evolution couples value coefficients to
-history differences. An exact matrix element at value four gives a history
-vector with zero initial value readout and nonzero readout after applying the
-assembly operator. Eliminating the history-difference sector produces an exact
-integral equation with memory.
+**At four:** the four last steps 1 + 3, 3 + 1, 2 + 2 and 2 × 2 are equally likely for the coherent law. They lead to six ordered trees. Uniform sampling of trees would give multiplication probability 1/6 rather than 1/4. The Gaussian mass of four is the same in both comparisons.
 
-This is the distinction from starting directly with the power maps of a circle.
-The circle gives the arithmetic value representation; the preceding source
-construction and the retained expression space supply response, internal
-variation and history-dependent evolution.
+**At six:** a tree has five operations with probability 5/7 and four with probability 2/7. Conditional on the value, independent increments of variance t give a Gaussian mixture with fourth cumulant 30t²/49. Two trials using the same tree but fresh increments have uncorrelated displacements. Their squared displacements have covariance 10t²/49. Conditioning on the length removes the dependence.
 
-## Read and verify
+**At seven:** two positive preparations built from the trees of six can have equal norm and identical initial value coefficients. When those trees are used to form seven, a difference appears in the unit coefficient. Measuring the value of the sum and following the evolution of its constituents are different experiments.
 
-- [A Spectral Construction of Natural-Number Arithmetic](../articles/a-spectral-construction-of-natural-number-arithmetic/README.md)
-- [Prime Decomposition and Operator Responses](../articles/prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic/README.md)
-- [Lean proof library and theorem mappings](https://github.com/bookwormseagull1980/Lean-Formalization-of-Arithmetic-and-Basic-Physical-Interfaces)
+## When is a value sufficient?
 
-Keywords: natural numbers, generated arithmetic, arithmetic expressions,
-conditional expectation, trace-class operators, operator semigroups, memory,
-formalized mathematics.
+Write Q for the value observation, V for its adjoint, R for the assembly operator and T(s) for the compression of the evolution to value coordinates. Comparing an uninterrupted run of duration 2s with a run in which the state is prepared again from its value at time s gives the identity
 
-## Research subjects and results
+> ⟨a, [T(2s) − T(s)²]a⟩ = ‖(I − VQ) exp(−sR) Va‖².
 
-### Primary subjects
+The difference measures exactly the part discarded halfway through. The weighted incidence form is nonnegative, and the total Gaussian mass at a value bounds its contribution to the trace even when that value has many expressions. A visible coefficient can grow from zero while the total norm decreases.
 
-Construction of natural numbers; Natural-number objects; Peano arithmetic; Unique factorization; Arithmetic expressions; Spectral theory; Gaussian semigroups; Non-Markovian dynamics; Memory kernels; Conditional expectation; Trace-class operators; Formalized mathematics; Prime numbers; Prime factorization; Prime number theorem; Hodge Laplacian; Spectral gap; Prime projection; Möbius function; Riemann zeta function; Fock space; Heat semigroups; Dirichlet series; Arithmetic quantum statistical mechanics.
+For each strictly positive conditional law and each positive time some initial preparations agree on all value coefficients yet disagree later. The pair may depend on the time. The entire family of compressed operators determines the memory kernel. Its integral measures the supremum of possible reductions in quadratic cost at a prescribed observation; the first moment determines whether this supremum is attained.
 
-### Methods
+## Continue reading
 
-Universal algebra; Structural recursion; Spectral decomposition; Heat semigroups; Probability measures; Hilbert spaces; Orthogonal projections; Self-adjoint operators; Trace-class estimates; Contraction semigroups; Integral equations; Projection methods; Gaussian tail bounds; Lean theorem proving; Machine-checked proofs; Homological algebra; Operator semigroups; Resolvent approximation; Spectral projections; Heat trace estimates; Gaussian regularization; Occupation-number representation; Graded traces; Dilation identities; Common-factor decomposition; Charge-defect identities; Fixed-point theorems; Interval enclosures; Mellin transforms; Tauberian theory.
+- [Arithmetic from Minimal Change I: The Spectral Formation of Natural Numbers](../articles/a-spectral-construction-of-natural-number-arithmetic/README.md): the construction, theorem guide, complete abstract and citation.
+- [Arithmetic from Minimal Change II: Prime Decomposition and Stability under Composition](../articles/prime-decomposition-and-operator-responses-in-spectral-natural-number-arithmetic/README.md): the difference between immunity to loss and observability.
+- [Prime decomposition and persistence](prime-operators.md): why the two orders of 2 + 3 make a useful test.
+- [Lean library and theorem index](https://doi.org/10.5281/zenodo.23254521): the scope of the accompanying formal proofs.
+
+## Subject index
 
 ### Results and research questions
 
-Spectral construction of natural-number arithmetic; Finite evaluation fibres of arithmetic expressions; Unique factorization on generated arithmetic modes; Exact separation of value and expression-history information; Nontrivial coupling between arithmetic values and expression histories; Trace-class operator from arithmetic expression assembly; Exact memory equation for arithmetic readout; Canonical scale and orientation transport of arithmetic; Prime numbers as degree-one Hodge zero modes; Sharp heat and resolvent approximations to the prime projection; Exact unit spectral gap in a decomposition Laplacian; Euler products and Möbius coefficients from occupation traces; Additive charge defects and multiplicative parity; Common-factor scale identities for signed arithmetic responses; Stable fixed point of the full Gaussian endpoint response; Three-dimensional Weyl counting from square energy and quadratic shell capacity.
+How can arithmetic arise from change?; When can equal values be substituted?; Orthogonal modes with correlated increments; A Gaussian mixture at six; Four last steps and six trees; Unique factorization of natural modes; Recovering memory from compressed observations; Nonautonomy at every positive assembly time; Gaussian control of infinite expression families; When is the least assembly cost attained?.
 
 ### Chinese subject terms
 
-自然数构造; 自然数对象; 皮亚诺算术; 唯一分解; 算术表达式树; 生成历史; 条件期望; 条件熵; 迹类算子; 非马尔可夫动力学; 记忆方程; 形式化数学; 素数; 素因数分解; 素数定理; 霍奇拉普拉斯算子; 精确谱隙; 素数投影; 莫比乌斯函数; 黎曼ζ函数; 福克空间; 欧拉乘积; 分解同调; 平方自由数.
+最小变化；自然数的谱构造；算术身份；可逆变化；内生相关；共同增量；高斯卷积半群；相关尺度；诺伊曼谱；圆周映射；绕数；调制与级联；有序半环；后继与递归；素数不可约性；唯一分解；算术表达式树；生成历史；相位纤维；相干形成；条件概率；条件熵；共同变化响应；详细平衡；迹类算子；观测与耗散；记忆核；舒尔补；算术扩张；谱逼近；Lean 形式化；皮亚诺算术；高斯选择；最小联合秩；自然数构造；算术生成；生成关系；高斯自相关；谱算术；高斯热核；复合律；稳定关系；有限相关窗；诺伊曼边界条件；谱模；连续与离散；圆周自同态；乘法级联；表达式计数；形成长度；等值替换；条件方差；条件期望；混合高斯分布；四阶累积量；算子压缩；自伴算子；观测子空间；非自治性；记忆方程；记忆效应；算术动力学；非马尔可夫动力学；极小二次代价；算术基本定理；最小变化生成自然数。
+
+### Search aliases
+
+Arithmetic from Minimal Change Part I; Arithmetic from Minimal Change 1; Part 1; 7A; 论文7A; A Spectral Construction of Natural-Number Arithmetic; Mori-Zwanzig; Levy-Khintchine; Gaussian autocorrelation; spectral arithmetic; expression fibers; Neumann eigenfunctions; Lean 4.
